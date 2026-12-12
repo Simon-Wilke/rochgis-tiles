@@ -1,0 +1,2808 @@
+Áöx
+parcels(€ OBJECTIDPINFloor
+ParcelTypeTaxYearPARID	ParStatusClass	AddressID
+SiteAddrNo
+PrimAddFlg
+HideNamFlg	OwnSeqNbr
+OwnerName1
+OwnerName2
+MultOwnFlg
+PctOwnrshp
+OwnTypCode
+OwnerAddNo	OwnStName	OwnStTypeOwnStDir	OwnerCity
+OwnerState	OwnerZIP5
+CtyTwpCode
+DeededSqFt	DeedAcresEMVLandEMVBldgEMVTotal	NeighDesc
+LandUseDes
+LivngUnits	PctLandCI	PctBldgCI
+AcrsLandTb	MainBldgs	MiscBldgs
+TaxDistUTA
+SchoolDist
+TIFPrjActv
+MinAssAgmt
+BegYRMinAs
+EndYRMinAs
+OrigParIndRollType	RecVersNoSectionTownshipRangeShape.STArea()Shape.STLength()	OwnerZIP4	OwnUnitNo
+OwnUnitDes
+PlatNumberPlatName
+AddParChld	AddStatus
+SiteStName
+SiteStTypeSitePostDirSiteCity	SiteStateSiteZip5InCareOfLotBlock
+SitePreTyp"
+#"
+0"
+1"
+4"
+A"
+N"
+P"
+S"
+Y"
+11"
+16"
+18"
+23"
+26"
+27"
+31"
+34"
+35"
+43"
+48"
+52"
+63"
+75"
+80"
+84"
+AZ"
+CT"
+DR"
+FL"
+IL"
+LN"
+MA"
+MN"
+NA"
+NC"
+ND"
+NE"
+NW"
+PL"
+RD"
+RM"
+RP"
+SE"
+ST"
+SW"
+WI"
+001"
+002"
+003"
+004"
+005"
+006"
+007"
+008"
+009"
+010"
+011"
+012"
+013"
+014"
+015"
+016"
+017"
+018"
+019"
+020"
+021"
+022"
+023"
+024"
+025"
+026"
+027"
+028"
+029"
+030"
+031"
+032"
+033"
+034"
+035"
+036"
+037"
+038"
+039"
+041"
+100"
+101"
+106"
+108"
+121"
+135"
+200"
+201"
+242"
+243"
+246"
+247"
+250"
+251"
+252"
+253"
+254"
+255"
+256"
+257"
+258"
+259"
+260"
+261"
+262"
+263"
+264"
+265"
+266"
+267"
+268"
+269"
+270"
+271"
+272"
+273"
+274"
+275"
+279"
+400"
+602"
+604"
+609"
+611"
+620"
+621"
+622"
+623"
+626"
+627"
+628"
+629"
+634"
+636"
+642"
+644"
+650"
+652"
+706"
+708"
+712"
+714"
+724"
+725"
+726"
+727"
+730"
+732"
+735"
+736"
+737"
+738"
+744"
+745"
+746"
+747"
+800"
+804"
+808"
+811"
+816"
+819"
+820"
+824"
+825"
+831"
+836"
+852"
+863"
+868"
+884"
+900"
+907"
+910"
+915"
+916"
+918"
+920"
+927"
+932"
+936"
+948"
+952"
+959"
+964"
+968"
+975"
+980"
+983"
+991"
+996"
+AVE"
+CIR"
+HWY"
+OAK"
+PRI"
+STE"
+TEE"
+0108"
+1003"
+1007"
+1008"
+1011"
+1016"
+1019"
+1024"
+1039"
+1071"
+1099"
+1103"
+1106"
+1142"
+1153"
+1161"
+1211"
+1214"
+1217"
+1222"
+1223"
+1230"
+1259"
+1286"
+1291"
+1305"
+1311"
+1314"
+1325"
+1344"
+1351"
+1355"
+1367"
+1378"
+1383"
+1396"
+1411"
+1412"
+1428"
+1431"
+1440"
+1447"
+1450"
+1462"
+1503"
+1510"
+1700"
+1808"
+1809"
+1810"
+1811"
+1812"
+1825"
+1826"
+1842"
+1846"
+1862"
+1863"
+1865"
+2107"
+2303"
+2304"
+3007"
+3110"
+4173"
+4225"
+4270"
+4284"
+4325"
+4340"
+4353"
+4365"
+4435"
+4444"
+4447"
+4463"
+4505"
+4511"
+4530"
+4544"
+4550"
+4576"
+4580"
+4585"
+4590"
+4607"
+4611"
+4612"
+4635"
+4636"
+4638"
+4662"
+4705"
+4760"
+4788"
+4825"
+4835"
+4840"
+4850"
+4851"
+4880"
+4884"
+4891"
+4911"
+4982"
+5011"
+5012"
+5019"
+5020"
+5027"
+5028"
+5033"
+5035"
+5036"
+5043"
+5105"
+5110"
+5113"
+5119"
+5125"
+5128"
+5129"
+5141"
+5142"
+5146"
+5149"
+5150"
+5153"
+5157"
+5158"
+5164"
+5165"
+5166"
+5169"
+5174"
+5182"
+5189"
+5190"
+5193"
+5197"
+5198"
+5200"
+5202"
+5203"
+5218"
+5220"
+5221"
+5224"
+5225"
+5232"
+5233"
+5234"
+5236"
+5238"
+5239"
+5240"
+5245"
+5253"
+5254"
+5256"
+5257"
+5272"
+5274"
+5275"
+5300"
+5303"
+5304"
+5316"
+5500"
+5513"
+7164"
+7554"
+8413"
+8472"
+8473"
+9456"
+BANK"
+BLVD"
+MAIN"
+UNIT"
+00468"
+00469"
+00471"
+00472"
+00473"
+00474"
+00476"
+01150"
+01232"
+02280"
+02281"
+02291"
+02462"
+03640"
+03670"
+03673"
+03674"
+03677"
+03678"
+03679"
+03905"
+04077"
+04078"
+04079"
+05143"
+05144"
+05145"
+05146"
+06646"
+08876"
+09011"
+09012"
+28115"
+32119"
+50117"
+50313"
+50337"
+53202"
+54603"
+54650"
+54669"
+54915"
+55129"
+55401"
+55407"
+55429"
+55440"
+55901"
+55902"
+55903"
+55904"
+55906"
+55975"
+55976"
+55987"
+58103"
+60062"
+85255"
+CANAL"
+FARGO"
+HOTEL"
+LOWES"
+MAINE"
+WENDY"
+010015"
+010800"
+020535"
+041975"
+041980"
+041985"
+042135"
+045265"
+045266"
+045267"
+045268"
+045269"
+045270"
+045271"
+045272"
+045273"
+045274"
+045275"
+045276"
+045277"
+045278"
+045279"
+045280"
+045281"
+045282"
+045283"
+045284"
+045358"
+045360"
+045362"
+045364"
+045366"
+045368"
+045396"
+045397"
+045399"
+047100"
+050618"
+053573"
+053574"
+053575"
+053576"
+053577"
+053578"
+053579"
+053580"
+053581"
+053582"
+053583"
+053584"
+053585"
+053595"
+053596"
+053600"
+056228"
+056230"
+056409"
+056410"
+056609"
+056610"
+059259"
+059308"
+059309"
+059317"
+059318"
+059319"
+059320"
+059321"
+059322"
+059323"
+059324"
+059325"
+059326"
+059327"
+059328"
+059329"
+059330"
+059331"
+059332"
+059333"
+059334"
+059335"
+059336"
+059341"
+059443"
+059444"
+059445"
+059446"
+059447"
+059448"
+059449"
+059450"
+059451"
+059452"
+059453"
+059454"
+059455"
+059456"
+059457"
+059458"
+059459"
+059460"
+059461"
+059462"
+059463"
+059464"
+059465"
+059466"
+059467"
+059468"
+059469"
+059470"
+059471"
+059472"
+059473"
+059474"
+059475"
+059476"
+059477"
+059478"
+060765"
+060766"
+060767"
+060768"
+060769"
+060770"
+060771"
+060772"
+060773"
+060774"
+060775"
+060776"
+060777"
+060778"
+060779"
+060780"
+060781"
+060782"
+060783"
+060784"
+060785"
+060786"
+060787"
+060788"
+061947"
+064119"
+064120"
+064169"
+064260"
+064279"
+065737"
+065738"
+065739"
+065740"
+065741"
+065742"
+065743"
+065744"
+065745"
+065746"
+065747"
+065748"
+065749"
+065750"
+065751"
+065752"
+065753"
+065754"
+065755"
+065756"
+065757"
+065758"
+065759"
+065760"
+065761"
+065762"
+065763"
+065764"
+065765"
+065766"
+065767"
+065768"
+065769"
+065770"
+065771"
+065772"
+065773"
+065774"
+065775"
+065776"
+065777"
+065778"
+065779"
+065923"
+065924"
+065925"
+065926"
+065927"
+065928"
+065929"
+065930"
+065931"
+065932"
+065933"
+065934"
+065935"
+065962"
+065963"
+065964"
+065971"
+067161"
+067162"
+067967"
+067989"
+068368"
+068430"
+068611"
+068613"
+071314"
+071918"
+071921"
+071922"
+071923"
+071924"
+071925"
+071926"
+071940"
+071941"
+071942"
+071943"
+071944"
+071945"
+071946"
+071947"
+071948"
+071949"
+071950"
+071951"
+071952"
+071953"
+071954"
+071955"
+071956"
+071957"
+071958"
+071964"
+071965"
+071966"
+071967"
+071968"
+071969"
+071971"
+071972"
+073074"
+073090"
+076035"
+076039"
+076040"
+076041"
+076042"
+076043"
+076044"
+076045"
+076046"
+076047"
+076439"
+076510"
+076511"
+076813"
+076814"
+076815"
+076820"
+076821"
+076825"
+076826"
+076827"
+076828"
+076829"
+076830"
+076831"
+076832"
+076833"
+076834"
+076835"
+076837"
+076840"
+076844"
+076845"
+076846"
+076848"
+076850"
+076945"
+077344"
+077345"
+077459"
+077460"
+077464"
+077595"
+077596"
+077597"
+077837"
+077838"
+077839"
+077842"
+077844"
+077845"
+077846"
+077962"
+077963"
+077979"
+077980"
+078291"
+078843"
+078901"
+079159"
+079608"
+079611"
+079705"
+080634"
+080637"
+081169"
+081170"
+081592"
+081598"
+081625"
+081626"
+081627"
+081628"
+081747"
+081748"
+081749"
+081786"
+082531"
+082744"
+082745"
+083447"
+083627"
+086657"
+086658"
+087356"
+087357"
+087358"
+087359"
+087363"
+087364"
+088471"
+089880"
+089881"
+090630"
+090631"
+090635"
+ASHLEY"
+BAIHLY"
+CONWAY"
+GALAXY"
+HWY 52"
+HWY 63"
+JUSTIN"
+PO BOX"
+WESTON"
+WILLOW"
+WINONA"	
+CARLTON"	
+HE,RONG"	
+RUTGERS"	
+SEE,MOA"	
+SPD LLC"	
+WICKLOW"	
+ZENG,HU"
+
+APPLETON"
+
+BROADWAY"
+
+JIN,LONG"
+
+LACROSSE"
+
+LAKELAND"
+
+MILITARY"
+
+NATIONAL"
+
+ONALASKA"
+
+PARKLAND"
+
+RED PINE"
+
+ROCKPORT"
+
+SHERBURN"
+
+SOUTHERN"
+
+SPEAK,YU"
+
+TOWNHOME"
+
+TPRM LLC"
+
+WINNETKA"
+
+WOODBURY"
+	CALVA,SAM"
+	FOOTHILLS"
+	GAZ,MARIA"
+	GREENVIEW"
+	HART,TONY"
+	JAY MAIER"
+	JUDD,JEFF"
+	KINGS RUN"
+	LONE PINE"
+	LU,ANDREW"
+	MILWAUKEE"
+	ROCHESTER"
+	SOUTHWOOD"
+
+ARCTIC FOX"
+
+BRIDGEVIEW"
+
+COMMERCIAL"
+
+FLEET FARM"
+
+GAZ,DANIEL"
+
+GIRMA,EYOB"
+
+HIGHWAY 63"
+
+HUANG,QIAN"
+
+LI,YANFENG"
+
+LUU,BIPING"
+
+LUU,VINH T"
+
+MEHRA,ALKA"
+
+MEYER,DALE"
+
+MSIR 9 LLC"
+
+N BROADWAY"
+
+NELSON,KIM"
+
+NORTHBROOK"
+
+RESTAURANT"
+
+RYANNA LLC"
+
+SCOTTSDALE"
+
+SEE,EECHOU"
+
+ST BRIDGET"
+
+STRIKE,JON"
+
+VAMENG LLC"
+
+WASHINGTON"
+
+WEST SALEM"
+
+WINCHESTER"
+BAKKE,DAVID"
+BOLAND,TROY"
+BREEN,JULIA"
+BUNNE,CALLY"
+BYRNE,DORIE"
+CALLI R LLC"
+CALVA,JASON"
+CANAL PLACE"
+CARTER,EARL"
+COMMON AREA"
+EAST SECOND"
+FERRO,CHADD"
+GOLF COURSE"
+HART,BROOKE"
+HOUSE,BETTY"
+LENWAY,ERIC"
+Land Parcel"
+MINNEAPOLIS"
+MOORESVILLE"
+MSIR 12 LLC"
+MYHRE,KEVIN"
+PARKING LOT"
+PELICAN BAY"
+PENZ,DANIEL"
+PLATT,MEGAN"
+RUN,SOPHARA"
+TARGET CORP"
+VELSOR,PAUL"
+VERMA,RAJIV"
+WALSH,TANYA"
+ZHANG,SHUYA"
+642611059308"
+642611059309"
+642611073074"
+642611076820"
+642611076821"
+642611078843"
+642611079611"
+642612087356"
+642612087357"
+642612088471"
+642613076848"
+642613076850"
+642613077344"
+642613077345"
+642613079608"
+642613079705"
+642613081592"
+642614076825"
+642614076826"
+642614076827"
+642614076828"
+642614076840"
+642614076844"
+642614078901"
+642614080634"
+642614080637"
+642614081747"
+642614081748"
+642614081749"
+642614089880"
+642614089881"
+642621087358"
+642621087359"
+642624056228"
+642624056230"
+642624087363"
+642624087364"
+642631076035"
+642631076039"
+642631076040"
+642631076041"
+642631076042"
+642631076043"
+642631076044"
+642631076045"
+642631077595"
+642631077596"
+642631077597"
+642632076046"
+642632083627"
+642633059336"
+642633059443"
+642633059444"
+642633059445"
+642633059446"
+642633059447"
+642633059448"
+642633059449"
+642633059450"
+642633059451"
+642633059452"
+642633059453"
+642633059454"
+642633059455"
+642633059456"
+642633059457"
+642633059458"
+642633059459"
+642633059460"
+642633059461"
+642633059462"
+642633059463"
+642633059464"
+642633059466"
+642633059467"
+642633059468"
+642633059469"
+642633059470"
+642633059471"
+642633059472"
+642633059473"
+642633059474"
+642633059475"
+642633059476"
+642633059477"
+642633059478"
+642633067989"
+642634059341"
+642634076439"
+642634081625"
+642634081626"
+642634081627"
+642634081628"
+642641076815"
+642641076829"
+642641076830"
+642641076831"
+642641076832"
+642641076833"
+642641076834"
+642641076835"
+642641076837"
+642641076845"
+642641076846"
+642641081169"
+642641081170"
+642642076047"
+642642076813"
+642642076814"
+642643077837"
+642643077838"
+642643077839"
+642644067967"
+642644077842"
+642644077844"
+642644082531"
+642644086657"
+642644086658"
+642711081598"
+642711090630"
+642714041975"
+642714041980"
+642714056609"
+642714056610"
+642714059259"
+642714083447"
+642731090631"
+642731090635"
+642741041985"
+642741050618"
+642741061947"
+642741064260"
+642741068611"
+642741068613"
+642742071314"
+642743064169"
+642743067161"
+642743067162"
+642743068368"
+642743068430"
+642744045358"
+642744045360"
+642744045362"
+642744045364"
+642744045366"
+642744045368"
+642744047100"
+642744064279"
+642744078291"
+643411045265"
+643411045266"
+643411045267"
+643411045268"
+643411045269"
+643411045270"
+643411045271"
+643411045272"
+643411045274"
+643411045275"
+643411045276"
+643411045277"
+643411045278"
+643411045279"
+643411045280"
+643411045281"
+643411045282"
+643411045283"
+643411045284"
+643411077979"
+643411077980"
+643411079159"
+643412056409"
+643412056410"
+643413064119"
+643413064120"
+643414045273"
+643414053573"
+643414053574"
+643414053575"
+643414053576"
+643414053577"
+643414053578"
+643414053579"
+643414053580"
+643414053581"
+643414053582"
+643414053583"
+643414053584"
+643414053585"
+643414053595"
+643414053596"
+643414053600"
+643414077962"
+643414077963"
+643511071918"
+643511076510"
+643511076945"
+643511077845"
+643511077846"
+643512071921"
+643512071922"
+643512071923"
+643512071924"
+643512071925"
+643512071926"
+643512071940"
+643512071941"
+643512071942"
+643512071943"
+643512071944"
+643512071945"
+643512071946"
+643512071947"
+643512071948"
+643512071949"
+643512071950"
+643512071951"
+643512071952"
+643512071953"
+643512071954"
+643512071955"
+643512071956"
+643512071957"
+643512071958"
+643512071964"
+643512071965"
+643512071966"
+643512071967"
+643512071968"
+643512071969"
+643512071971"
+643512071972"
+643512076511"
+643513045396"
+643513045397"
+643514042135"
+643521073090"
+643521077459"
+643521077460"
+643521077464"
+643521081786"
+643521082744"
+643521082745"
+643522059317"
+643522059318"
+643522059319"
+643522059320"
+643522059321"
+643522059322"
+643522059323"
+643522059324"
+643522059325"
+643522059326"
+643522059327"
+643522059328"
+643522059329"
+643522059330"
+643522059331"
+643522059332"
+643522059333"
+643522059334"
+643522059335"
+643522059465"
+643522060765"
+643522060766"
+643522060767"
+643522060768"
+643522060769"
+643522060770"
+643522060771"
+643522060772"
+643522060773"
+643522060774"
+643522060775"
+643522060776"
+643522060777"
+643522060778"
+643522060779"
+643522060780"
+643522060781"
+643522060782"
+643522060783"
+643522060784"
+643522060785"
+643522060786"
+643522060787"
+643522060788"
+643522065737"
+643522065738"
+643522065739"
+643522065744"
+643522065745"
+643522065746"
+643522065747"
+643522065748"
+643522065749"
+643522065750"
+643522065751"
+643522065752"
+643522065753"
+643522065754"
+643522065755"
+643522065756"
+643522065757"
+643522065758"
+643522065759"
+643522065760"
+643522065761"
+643522065762"
+643522065763"
+643522065764"
+643522065765"
+643522065766"
+643522065767"
+643522065777"
+643522065778"
+643522065779"
+643523065740"
+643523065741"
+643523065742"
+643523065743"
+643523065768"
+643523065769"
+643523065770"
+643523065771"
+643523065772"
+643523065773"
+643523065774"
+643523065775"
+643523065776"
+643523065923"
+643523065924"
+643523065925"
+643523065926"
+643523065927"
+643523065928"
+643523065929"
+643523065930"
+643523065931"
+643523065932"
+643523065933"
+643523065934"
+643523065935"
+643523065962"
+643523065963"
+643523065964"
+643523065971"
+643524045399"
+ARAOZ,MONICA"
+ARAOZ,PHILIP"
+BERG,DAVID A"
+BLS ROCH LLC"
+BOHN,JESSICA"
+CHEE,LIONG S"
+CIVIC CENTER"
+CLARK,DALE L"
+DO,QUYNH THI"
+EVJEN,JOSEPH"
+FOLKENS,LORI"
+FOREST KNOLL"
+GATHJE,DAN J"
+GOLF COURSES"
+HANLON,PETER"
+HARRISON,TOM"
+JUDD,COLLEEN"
+KIZER,DILLAN"
+KIZER,HANNAH"
+LE,THI QUYNH"
+MINI STORAGE"
+N SCOTTSDALE"
+NADIM NASSAR"
+NGUYEN,HENRY"
+NGUYEN,MARIA"
+PARKASH,MAYA"
+PETRICH,MARK"
+STEWARTVILLE"
+STRIP CENTER"
+STROUP,COREY"
+STROUP,KELLI"
+TESTER,DAVID"
+TRUAX,TYRONE"
+USTBY,LISA A"
+USTBY,TODD R"
+WILEMAN,TODD"
+WILLOW POINT"
+WINGO,MAJKEN"
+WINGO,WILL L"
+ABBOTT,ROXINE"
+ALLEN,FRANK B"
+BOWDEN,MARK T"
+BUNGUM,JUDY A"
+CENTURY RIDGE"
+COHRS,BARRY A"
+CREMER,ALICIA"
+DAYTONA BEACH"
+DENTAL CLINIC"
+DESPINS,TANYA"
+DESPINS,TYLER"
+FOLKENS,BARRY"
+GOLDNE VALLEY"
+GRIMSRUD,KONI"
+GROVES,JANE M"
+HANSON,WADE P"
+HICKS,KELLY L"
+HUANG,LINDA L"
+JEANETTE QUAM"
+JOHN B ARNOLD"
+KNORR,REBECCA"
+LOUKS,AARON C"
+MAINE HEIGHTS"
+MEDICAL OTHER"
+MEYER,BEVERLY"
+MEYER,BRIAN R"
+MILLER,ANDY H"
+MOVIE THEATRE"
+MYHRE,LAURA J"
+NELSON,GRAHAM"
+NORBY,ROBYN S"
+NUNEZ,JULIE L"
+ORDUNO,TERESA"
+PBB WOODS LLC"
+QUICK, ANGELA"
+REESE,DIANA L"
+RELLER,DEANNA"
+RMN HOTEL LLC"
+RUSZCZYK,ADAM"
+RUZEK,JAMES D"
+RUZEK,LYNDA D"
+SCHNEIDER,JAY"
+SINGLE FAMILY"
+SMITH,REBECCA"
+SOUTHERN PINE"
+SOUTHERN VIEW"
+SOUTHERN WOOD"
+SOUTHERN WOOS"
+SOUTHERNWOODS"
+SPINDLER,TESS"
+SPRING VALLEY"
+STANGL,MARY L"
+TIEDE,CAROL A"
+TRUAX,NANCY E"
+WENDORF,BRUCE"
+YAHNKE,RYAN J"
+ABBOTT,STANLEY"
+ALLEN,KRISTINE"
+APT 100+ UNITS"
+BANKS,JOSHUA C"
+BANKS,KRISTA J"
+BATDORF,TRAVIS"
+BENSON,ANITA E"
+BOHN,MICHAEL A"
+BOLAND,DIANA M"
+BROGAN,TRACI M"
+BUNNE,TAYLOR S"
+CARTER,BARBARA"
+CHI,PHUY VORNG"
+COHRS,LAURIE J"
+CONWAY,JESSICA"
+CRAGO,SHARON F"
+DAHLKE,RUSSELL"
+DEGEUS,MICHAEL"
+ELDER,JOSEPH P"
+FISHER,KELLY R"
+GENAIDA BENSON"
+HEALTH/FITNESS"
+HICKS,DUSTIN J"
+HIGH SOUTHEAST"
+HIGH TOWNHOMES"
+HU TRUST,JENNY"
+HURNE,SAMUEL E"
+IBRAHIM,NIMO A"
+JAMES,MINNIE L"
+JAMES,SHARON T"
+JERRY SORENSON"
+JUDD,WILLIAM F"
+KAPLAN,TRACY L"
+KEK,RANDY LAYI"
+KNAUSS,SCOTT A"
+KROCHTA,ERIC J"
+LOUKS,TAYLOR M"
+LOUN,NAI-HEANG"
+MEEKER,WAYNE L"
+MESSINA,PHILIP"
+MORRIS,MARLO B"
+NESBURG,PAUL A"
+NIGON,DENNIS L"
+NIGON,SANDRA K"
+OHARA,DANIEL E"
+OLSON,MAXINE A"
+PIERSON,DANIEL"
+RAICHE,ALLAN B"
+RELLER,MICHAEL"
+SHEVLIN,GREG S"
+SOUTH MEMORIAL"
+SOUTHERN HILLS"
+SOUTHERN RIDGE"
+SOUTHERN WOODS"
+SQUIRES,CHERYL"
+STRAIN,AARON L"
+STRIKE,DEBORAH"
+THORSEN,JOHN C"
+THORSEN,MARY Z"
+WALSH,DANIEL T"
+WERNSTROM,MARK"
+WEST TOWNHOMES"
+WIGLE,DENNIS A"
+WILLIAMS,BRUCE"
+WILLIAMS,VANCE"
+2a AGRICULTURAL"
+ALI,IDIRIS ABDI"
+AUTO DEALERSHIP"
+BACON,MICHAEL N"
+BAKKEN,STEVEN W"
+BAUER,HERBERT S"
+BENSON,ROBERT A"
+BENSON,VERLYN R"
+BERSANO,MELANIE"
+BZ VENTURES LLC"
+CANAL PLACE 2ND"
+CANAL PLACE 3RD"
+CANAL PLACE 4TH"
+CANAL PLACE 5TH"
+CANAL PLACE 6TH"
+CANAL PLACE 7TH"
+CHAU,LUONG VINH"
+CHUTKA,DARRYL S"
+CLARK,SUZANNE M"
+COMMERCIAL SHOP"
+CONWAY,BENJAMIN"
+CORNEJO,EDUARDO"
+DEGEUS, MICHAEL"
+DOUGHERTY,CAROL"
+ELDER,LINDSEY S"
+EVJEN,CHARLOTTE"
+FERRO,KATHERINE"
+FLEX INDUSTRIAL"
+FOGARTY,MICHAEL"
+GARDNER,WILLIAM"
+GREEN,GEORGETTE"
+GRIMSRUD,DANA C"
+HANSON,IRROLD M"
+HELGESON,JANE M"
+HU TRUST,ARTHUR"
+HURNE,THERESA E"
+JOHNSON,DUANE R"
+JOHNSON,ISAAC O"
+JOHNSON,MEGAN L"
+KILIAKI,SHANGWE"
+MAHLUM,ALBERT M"
+MAHLUM,EUNICE K"
+MOE,PAUL EUGENE"
+NARDINE,MICHAEL"
+NELSON,ELISSA M"
+NELSON,THOMAS G"
+PETRICH,LYNDSAY"
+REESE,ELIZABETH"
+REESE,MICHAEL C"
+RIETMANN,LISA A"
+ROSSIGNOL,CAROL"
+SAWCHUK,CRAIG N"
+SAWCHUK,TESSA C"
+SPEAK,GARRETT B"
+STRAIN,KRISTA M"
+STUTZ,MICHAEL J"
+ACKERMAN,BRENT G"
+AG  W/BLDG 35AC+"
+AKINBOLU,ABIODUN"
+ALLEN,KIMBERLY C"
+ANDERSON,JAMES D"
+ANDERSON,NANCY J"
+BACON,MICHELLE L"
+BAKKEN,BEVERLY J"
+BEDEKOVICS,TIBOR"
+BOLAND,RAVONNE M"
+BROGAN,MICHAEL B"
+CURTIN,ELIZABETH"
+FOREST KNOLL SUB"
+FOWLER,CHARLES L"
+FRANTZ,LILY ANNE"
+GABRIELSON,NAOMI"
+GARDNER,JENNIFER"
+GATHJE,MARYANN L"
+GILLMORE,MELISSA"
+GROVES,GREGORY P"
+HAGSTROM,DAVID W"
+HANSON,TABITHA K"
+JOSSELYN,DAVID E"
+KEECH,KATHLEEN P"
+LENWAY,KATHERINE"
+LESMEISTER,JASON"
+MCARNEY,DENISE M"
+MCCARNEY,SHAWN M"
+MEGLICH,PATRICIA"
+NARDINE,PATRICIA"
+O'CONNELL,DAWN C"
+OHARA,JENNIFER A"
+PHAM,KENNY HOANG"
+PIERSON,KARLYN E"
+RICHLAND ESTATES"
+SEVERSON,DAVID L"
+SEVERSON,SHERI B"
+SHERMAN,CONNIE D"
+SHEVLIN,TRACEE L"
+STIER,THEODORE J"
+SWENSON,COURTNEY"
+THORSON,SHEILA L"
+WEDGE WOOD CREEK"
+WERNIMONT,RONALD"
+WILLIAMS,REBECCA"
+2b RURAL PRESERVE"
+ACKERMAN,LAURIE L"
+AKINBOLU,BEATRICE"
+BATDORF,HEATHER L"
+BENSON,PATRICIA A"
+BJORNSON,TRACIE R"
+BJV ROCHESTER LLC"
+BOYCE,ELIZABETH A"
+BREEN,WILLIAM GUS"
+CARLSON,CLAUDIA M"
+CHAMBERLAIN,KATHY"
+CHOSE,RYAN ROBERT"
+CITY OF ROCHESTER"
+CUNNINGHAM,SHARON"
+DONALDSON,BRYAN W"
+ERICKSON,J PARKER"
+HAGSTROM,TAMARA L"
+HICK,JACQUELINE K"
+HJELTER SR,ERIC A"
+HJELTER,ANNETTE J"
+JOHANNS,KATHRYN M"
+JOHNSON,KATHRYN E"
+JOHNSTONE,DAVID S"
+JOHNSTONE,PEGGY L"
+KASTLER,MARILYN L"
+KIRSCHNER,PAULINE"
+KROCHTA,ERIK JOHN"
+MAGRUDER,SANDRA J"
+MAINE HEIGHTS 2ND"
+MATHISON,CONNIE J"
+MATHISON,LAVERN G"
+MINTER,VIRGINIA L"
+MOE,SUZANNE MARIE"
+MORRIS,MARSHALL A"
+NEVLING,DEBORAH J"
+PETERSON,SHARON L"
+PETTERSON,TANYA M"
+RADAKOVIC,NEVENKA"
+RIETMANN,DARVEY D"
+ROCHESTER TWP C/I"
+RURAL VACANT LAND"
+SALES AND SERVICE"
+SCHNEIDER,SUSAN J"
+SHERMAN,RICHARD H"
+SMITH,CATHERINE R"
+SOUTH 48TH STREET"
+STANTON'S 2ND SUB"
+WERNIMONT,ROSALIE"
+WILEMAN,CONSTANCE"
+WOODCOCK,MARTIN W"
+WYTASKE,BRADLEY J"
+YAO,JOSEPH DU CHE"
+ZERO ENTRY CONDOS"
+ZIMMERMAN,ALVIN D"
+4576 MAINE AVE LLC"
+5e CIA COMMON AREA"
+ADERE,ASSAMENECH T"
+AG BARE LAND 35AC+"
+AG BARE LAND <35AC"
+B&F PROPERTIES LLC"
+BRAUN,SHANE RONALD"
+BREMSETH,GREGORY N"
+BUS/TRUCK TERMINAL"
+CTY OF ROCH EXEMPT"
+CUNNINGHAM,HOLLY A"
+DUGGIRALA,MURALI K"
+EGGENBERGER,RITA M"
+EVENT CENTER/VENUE"
+FICHTINGER,DAVID J"
+GALBRAITH,PATRICIA"
+GOETTKE,BERNWARD G"
+MCDONALD'S USA LLC"
+MORTIMER,RANDALL H"
+NEWTON LOWER FALLS"
+OLMSTED COUNTY PRL"
+PATTERSON,JOSEPH C"
+PATTERSON,NICOLETA"
+PEHLING,BENJAMIN J"
+ROBINSON,MICHAEL W"
+ROBINSON,ROXANNE J"
+RTG PROPERTIES LLC"
+SJC PROPERTIES LLC"
+WILLOW CREEK PLAZA"
+WOODCOCK,REBECCA A"
+WYTASKE,MICHELLE R"
+ZIMMERMAN,STACEY L"
+BERSANO,CHRISTOPHER"
+BREMSETH,KIMBERLY A"
+CHAMBERLAIN,PATRICK"
+CITY VIEW TOWNHOMES"
+CUNNINGHAM,STEVEN M"
+ESPINOZA,ANNA LEIGH"
+GALBRAITH,RICHARD L"
+KARABATSOS,SANDRA A"
+MARQUEE CAPITAL LLC"
+NEIGHBORHOOD CENTER"
+NORTHLAND SOROC LLC"
+OSMUNDSON,BEVERLY R"
+OSMUNDSON,WILLIAM N"
+RACH TRUST,GERALD J"
+REM INVESTMENTS LLC"
+VELSOR TRUSTEE,PAUL"
+WESTRIDGE HILLS INC"
+31 ROCKPORT LANE LLC"
+BATES TRUSTEE,LORI A"
+BROADWAY AT 48TH LLC"
+CHENEY ROCHESTER LLC"
+CHOU TRUSTEE,CLAUDIA"
+CITY LANDS 106-14-26"
+CITY LANDS 106-14-27"
+CITY LANDS 106-14-34"
+CITY LANDS 106-14-35"
+FICHTINGER,MELISSA S"
+GOVERMNMENT BUILDING"
+HALLE PROPERTIES LLC"
+HERRING TRUST,MARY K"
+KRASZEWSKI,MICHAEL J"
+MAROFSKE,CHRISTINE A"
+MCKNITE JR,PATRICK E"
+MIKKILINENI,PRASAMSI"
+NORTHLAND INVESTMENT"
+NUKIC PROPERTIES LLC"
+ODENBACH,BRUCE ALLEN"
+ODENBACH,MARCIA JEAN"
+OHASHI,ROBYN MICHIKO"
+PETERSON,JON MICHAEL"
+PETERSON,RANDI LARAE"
+RETENTION POND/DRAIN"
+SCHWANBECK,ELISE ANN"
+SQUIRES,MICHAEL JOHN"
+VELSOR TRUSTEE,KAREN"
+BLATTI TRUSTEE,DANA M"
+DONALDSON,STEPHANIE M"
+DOUGHERTY,JOSEPH KENT"
+GAS/CONVENIENCE STORE"
+HANSON,HAROLD ANTHONY"
+KK & G PROPERTIES LLC"
+MOLELLA TRUST,ROBIN G"
+PETERSEN,RILEY JEROME"
+SERVICE/REPAIR GARAGE"
+SMITH-PETTERS,CLINTON"
+SOUTHWEST STORAGE LLC"
+BLATTI TRUSTEE,A BRUCE"
+BOUTHILLIER,BETTY JEAN"
+BRANDENBURGER,WESLEY R"
+CANAL PLACE POINTE LLC"
+COMMERCIAL VACANT LAND"
+HERMAN TRUSTEE,COREY J"
+HERRING TRUSTEE,MARY K"
+LOWES HOME CENTERS INC"
+MAHER TRUSTEE,BONNIE J"
+MCKNITE,DEBORAH MATSON"
+MOSALLAMI,ADEL MOHAMED"
+MUSSMANN TRUST,GARRY V"
+NIEHUASEN TRUST,NICK J"
+SOUTHERN WOODS 1ST ADD"
+SOUTHERN WOODS 3RD ADD"
+SOUTHERN WOODS 4TH ADD"
+VAN LOON TRUSTEE,JON A"
+WILLOW CREEK PLAZA 2ND"
+2b AG RURAL VACANT LAND"
+CITY ROCHESTER APT - SE"
+EANNELLI TRUSTEE,JUNE I"
+FNG GOLF OPERATIONS INC"
+FRERICHS TRUST,DIANNE R"
+GILLMORE,BENJAMIN JASON"
+HARRISON TRUSTEE,SEAN K"
+INFINITY-HOA DEPARTMENT"
+J PETER INVESTMENTS LLC"
+KARABATSOS,ANASTASIOS K"
+MUSSMANN TRUST,MARCIA D"
+NIEHAUSEN TRUST,KAREN S"
+PTACEK-RAICHE,PAULINE H"
+RESIDENTIAL VACANT LAND"
+ROCHESTER TWP UNPLATTED"
+ROSEN TRUSTEE,MICHAEL D"
+WEST EIGHTY DEVELOPMENT"
+2b RES RURAL VACANT LAND"
+ADKINS TRUSTEE,RAWLA JOY"
+ADKINS TRUSTEE,TERRY LEE"
+BRANDENBURGER,MICHELLE A"
+BROWN TRUSTEE,LAWRENCE J"
+BROWN TRUSTEE,PATRICIA L"
+CHONIS-RUSZCZYK,KELLEY M"
+FIRECREST PROPERTIES LLC"
+FOREST KNOLL ASSOCIATION"
+FOREST KNOLL CNDO CIC313"
+INFINITY -HOA DEPARTMENT"
+KAEHLER TRUSTEE,JANICE K"
+LARGE RETAIL > 50,001 SF"
+MAINE STREET DEVELOPMENT"
+MCNEILL TRUSTEE,DENNIS L"
+STERLING PROPERTIES LLLP"
+WATERFRONT BUSINESS PARK"
+WILLOW CREEK COMMONS LLC"
+MAINE AVENUE CONDO CIC337"
+NORTH AMERICAN REALTY LLC"
+NORTHLAND INVESTMENT CORP"
+PETERS TRUSTEE,LYNNETTE K"
+PETRIE TRUSTEE,KATHLEEN P"
+SK HOLDINGS ROCHESTER LLC"
+SULTAN LAPID,ANNA JULIETA"
+3a COMMERCIAL PREFERENTIAL"
+3a INDUSTRIAL PREFERENTIAL"
+4c(2) QUALIFY GOLF COURSES"
+5e RESIDENTIAL COMMON AREA"
+ANDRIANIFAHAN,NARINDRA H R"
+HARRISON TRUSTEE,BARBARA J"
+MANDLER TRUSTEE,BENJAMIN S"
+NASSAR TRUST,MARIE-THERESE"
+ROCHESTER COMMERCIAL SOUTH"
+ROCHESTER INDUSTRIAL SOUTH"
+SALSCHEIDER,MICHAEL JOSEPH"
+STEVEN J CHENEY/FLEET FARM"
+STUTZ,JACQUELINE R SWANSON"
+THINK FEDERAL CREDIT UNION"
+WILLOW POINT TOWNHOMES HOA"
+5e MUNICIPAL-PUBLIC SERVICE"
+BONNIE VISTA PROPERTIES LLC"
+FIRST ALLIANCE CREDIT UNION"
+FLEET FARM ADD TO ROCHESTER"
+MAINE STREET DEVELOPMENT CO"
+MAYO EMPLOYEES CREDIT UNION"
+ROLLING HILLS FARMSTEAD LLC"
+WILLOW POINT TWNHOMES ASSOC"
+4a APARTMENT 4 OR MORE UNITS"
+ANDRIANIFAHANANA,MAHEFATIANA"
+EFN ROCHESTER PROPERTIES LLC"
+JOHNSON TRUSTEE,LAURICE KAIA"
+WATERFRONT BUSINESS PARK 2ND"
+WILLOW POINT TWNHMS CIC #200"
+ATTN PROPERTY TAX DEPT T-2321"
+BEDEKOVICSNE-GAJDOS,GABRIELLA"
+CONVENIENCE STORE INVESTMENTS"
+MINI STORAGE -CLIMATE CONTROL"
+SOUTH BROADWAY BUSINESS CEN 1"
+SOUTHERN WOODS 5TH T/H CIC190"
+SOUTHERN WOODS SECOND HOA INC" 
+ATTN TAX DEPT (MAIL CODE 2ETA)" 
+MAINE STREET DEV CO OF ROCH LL" 
+SOUTHERN WOODS 2ND ADD CIC#151"!
+BONNIE VISTA PROPERTIES LLC LLC"!
+HEERS-ROSEN TRUSTEE,JOSEPHINE E"!
+MAINE STREET DEV CO OF ROCH LLC"!
+MEDIUM RETAIL 9,001 - 20,000 SF"!
+ONE PROPERTIES OF MINNESOTA LLC"!
+WOLESKY HERMAN TRUSTEE,SHELLY L"#
+!1a/4bb(1) RESIDENTIAL SINGLE UNIT"#
+!4b(4) UNIMPROVED RESIDENTIAL LAND"#
+!5e MUNICIPAL-PUBLIC SERVICE-OTHER"#
+!INDUSTRIAL EQUITIES ROCHESTER LLC"$
+"MAIN STREET INVESTORS OF ROCHESTER"$
+"VILLAGE ON THE GREEN II-1ST CIC123"%
+#QUICK SERVICE RESTAURANT > 1,500 SF"(
+&A L S PROPERTIES CAREFREE SELF-STORAGE"(
+&MAINE AVENUE CONDOMINIUMS OWNERS ASSOC"(
+&SOUTHERN WOODS FIFTH TOWNHOMES HOA INC"*
+(VILLAGE ON THE GREEN TOWNHOME CONDO ASSN"	 •Œ¿|Àð@"	¾ÀfšCþ@"	âýè"ð@"	?‹·1Ð@"	° ?z@"	böé@"	ÒRNi„@"	:Ò±Ô‚Œ@"	aªÿk¦@"	”Ñýk¦@"	Õ€nñkã@"		:Ì¾E[¦@"		Oã›ÿÜï@"	!p]ßKA"	T¦Ì¼j¦@"	›÷—}@"	Oži²0Ò@"	‹oûûòë@"	¥86q¾“@"	<²Ÿ0›@"	ø^È@"	g”¢eï@"	i¸öy@"	ÕXÃ{@"	é2¦¯º@"	þ	!ðÈ@"	Fi­vkÍ@"	U†X… ±@"	gÊéÜò}@"	šXG@?}@"	²oÛã@"	ä'zõ¯Ñ@"	ù¤\l¦@"	BÓŠV"A"	Z \‡[Ó@"	3	Ö²A"	ˆ= ‹¤Ï@"	°,ßðo@"	ÅG7ìA"	ÙÉî~oA"	Ü@ÑéA"	lÓ%¨/{@"	ïjõŒ Ú@"	âˆ —’@"	&JC‰ÛË@"	tÒ›l¦@"	€ŠRv$°@"	µo]õ×@"	Ã¨¨ Àk@"	€AÓq_€@"	¯Î›BH„@"	ãû·FaÉ@"	)&òOÄ@"	6ë-#ñ@"	»wëZiÄ@"	x¨£pÄ@"	’<vÿŸl@"	ðfRJî@"	{æ¥¼i¾@"	ö9á7É@"	}‰£J¡@"	 ÙC §Ø@"	€X…Ú¨0A"	’2†@"	¸ëL}@"	.Éøàæz@"	 (ƒ³ÆûŒ@"	 ¼µÉq•@"	"°…H€@"	"²ði¨@"	"¤ËÉÀk@"	"Ó4}%UÎ@"	"ê“I4Þ¥@"	#%PœSñ@"	#Ìò¡5f§@"	#îm‘ l¦@"	$dÇ\Àk@"	$TMì
+l¦@"	$cT#ÿÛ¦@"	$ei;WÑ@"	$ó-I,Ä@"	$öm‡ÿ@"	%a$-Ÿû@"	%‚V½#ã@"	&‹o÷!2A"	&çÅæ0L›@"	'\·ñéqœ@"	'm§?™Ö@"	'™¦ÒA"	'¬à*û á@"	'¶BAÿ’@"	(–&…@"	(pd§ªÆ@"	(Kd L|@"	(‘™_±a@"	)_ƒ>µ@"	)¯s\aÉÓ@"	)·à&Z…€@"	*h\.4ö A"	*¿PÉSŒ@"	+O+î¼´„@"	+¸>P?‡Æ@"	+Ë“V°øÐ@"	+ÑsbýÌ@"	+Ûç¯Ú	s@"	+ûÔ7ù! A"	,È½ez@"	,…Æ«n›@"	,§oÍÀk@"	,­g†,ú@"	-¤Ö¶‘@"	-ùóki!}@"	.ÊfA"	/`Ø>aÌ@"	/À6pŸ¤@"	0“¦ô†}å@"	1æñÇ ©@"	1è
+ôÿ¿k@"	1û;#œ@"	2‚ÿTàÉ@"	2/±›è„€@"	2l3Å£ã@"	2rŒ>Œˆz@"	2‚¬Àk@"	2Èn’€¶Š@"	2Ðù–A£@"	2äQèwÄ@"	2é“A¾x•@"	3))›ÑE@"	3=N<@S‰@"	3L«æì­€@"	3
+v¦T’@"	3ÌTÁÒ$È@"	3Ól¯ÓêÖ@"	4q¿·µjj@"	4‡·B€@"	4±†»l¦@"	4äíè 1Ð@"	4èíb+±Ú@"	5Rú‡õ@"	5*ç÷ø"Ã@"	5N´íÖ	Ð@"	5r¸À}ËÐ@"	6`iÍP!¢@"	6ƒC "YÒ@"	7GßcÀk@"	7•mÆì1A"	7§Føµæz@"	7·ï™ Àk@"	7ï†á¼|@"	7ôk’ x™@"	7üfü@"	8Ã¾—°™A"	9r ¨/@"	9Kÿh•@"	9y•Âc‡@"	9…âÌÈ@"	:?CÒ®¡@"	;HJˆèKŒ@"	;¸„éV‘@"	;ßî]ûÐ@"	<	ÛÉ;‘Ô@"	<.dÕ©R×@"	<‘ÄÐl¦@"	<Òi-Ò¬„@"	=ej-Xõ@"	=Ð ¯‚k@"	>]ðº8A"	>ÏÔ)P†{@"	??þwë
+Ô@"	?ŠuV€@§@"	?°W"ÿk¦@"	@p·ý¿k@"	Ap·ý¿k@"	AçÜäˆ@"	B­ž½„×@"	BÇ¢’¨09A"	C
+ÈÜýè A"	Dz7BR¨@"	D¹¤6›9ç@"	E»s>¼d‚@"	F€ÉxÿŸl@"	F¥—¿VŽÑ@"	F×Wß›Ù“@"	GcjóæEÊ@"	Gg´Uªá2A"	G’õ‡Rhè@"	Gø™ù+@"	H:p¯Á©@"	H÷`¶ÀË@"	I=JŸ­;ç@"	JBS8`iÄ@"	K°
+´@"	K!vQÖçÔ@"	KóC£Àk@"	LgºA ‚@"	L„S7G×@"	LÔ0+Î™Ñ@"	L÷¾“Tá@"	M®Üz @"	Mž¦µT~@"	MêñTC‰@"	MþbÓ@"	NµE(xÞ@"	OŠµ`Cƒ@"	O£,QÐWÏ@"	Oû·”A"	P?›,w@"	PI)œ«NÒ@"	QDì6‹iÊ@"	Q„C6A"	Qª™¤V¦@"	Q¬±×J{f@"	QÖN
+Œ:©@"	Qù)p¥x@"	R[Å¡m÷@"	Rm‘¤Á7Å@"	SP|¤Àk@"	S„*ø€@"	S©Y*¬O@"	SÄˆJ¨‚@"	Sô³P9¶k@"	T½óÎöÂ‚@"	TþtŒŠ@"	V0­çbÄ@"	V‘øB?z@"	V›±fÀk@"	W?Î¸l]‚@"	WÜÿR`¯@"	Wà×Â2É@"	WïåTÞÔ@"	X3¨Õ|€@"	XB·æñ‚¨@"	Xš´™l¦@"	XËýÀý¿k@"	XÑ“ËšÑ@"	Y9fíÚŒí?"	Z±79ªHz@"	[4p´ÄÎ{@"	[Þ´\_€@"	\åÆ‡A"	\RõòñÉŽ@"	\ÅŸÄ¾‘@"	]ÆGQþÄ‡@"	^AZZE‚@"	^Pyük¦@"	_&`Yt…@"	_)ˆù$Ï@"	_iS»ë£@"	_Ë
+Z4A"	`pÇv9x˜@"	b‘€@
+²@"	f&p7Þ’@"	fYßÃŒ@"	fu€k~3Ñ@"	fÛë+j-Û@"	füîU??z@"	g4Ñø³î|@"	gØKuÑ¿€@"	gûâ«8¢í@"	hRg
+g!A"	hÊl¾¹<Í@"	hí<: Àk@"	i^à.A"	icF³&7÷@"	j'v=¦$á@"	jÕ¾ÿ¤@"	jóålÖÍ@"	kk´Ûn§A"	k¤›RþqÍ@"	l1Ð@Cˆ†@"	le›é l¦@"	l¾¬7Ä†@"	mhI.}/»@"	m‹#9V@"	n¤é×É@"	nàÅÜ9|@"	oÌ°+¥Ü@"	oZ+Iy¯ˆ@"	oxB?z@"	o¼5ky~@"	p"¸!rÓ@"	pmhÀ9}@"	p­™àrG@"	pÈ«¨+ø;A"	q?U·AŠ@"	qXyì`a‰@"	q\¤apé@"	q¾=ä•@"	r@6vûˆó@"	rXVª0ÛÐ@"	r•‘¶Ïy@"	r÷’Àk@"	s'4uuˆ@"	sÃà%î_z@"	tqkÑ&AÊ@"	t±§P+£@"	t½«’ÊÈÍ@"	uQk-¤‡@"	u^S\Æc£@"	u—Ðhœ}÷@"	u÷YÁ½@"	v+W§€‡@"	v*ÍŒÝ]É@"	vX¨M2ù€@"	vfHjÆ	|@"	v}ã|«Í@"	vÄEuÀ@"	v¶ïL”%Ë@"	w¢fo@"	w2rÚ‹Và@"	w5ÇWÿk¦@"	wn‘Î×Ãä@"	x×ì½îàÌ@"	y_WÿKì×@"	y“Ù¡4Î@"	yÏ[O@j@"	yÒÔ—¯ev@"	yÔa)ÿÛ¦@"	yÛ¤µnJA"	yïæ¯Ž%‹@"	z)‹˜G§@"	z8†]y¹Ì@"	{/–·+·@"	|UÉ)Zz@"	|pLlÄÓ@"	|–…hþ"Ã@"	|Ú„i"V‰@"	}7:»ÊpÔ@"	}D6×JLª@"	~qøk¦@"	~::¢Qs@"	~L“‰ˆà@"	~æðÔ‚@"	g€Í€@"	€K%ý6Œ@"	€P¢÷¶‚@"	€ÃÊôm—@"	Gï@j@"	­K<(o@"	–X/’@"	³ˆø’@"	T_¨[-ß@"	‚;©«n{f@"	‚@^ƒºà@"	‚Y×6Ý;…@"	‚×©ð[wÐ@"	‚à—l¦@"	ƒUáïî@"	ƒjf3€@"	„	\ê_A"	„)Åä/t	A"	„ÕeôôA"	…Ù
+‹bÉ@"	….øüa˜@"	…3l+…î@"	…@C­l¦@"	…yå{ü¿k@"	…˜°xÕnð@"	†í.DŠ@"	†	Æ­Cƒå@"	†"Òƒ†“É@"	‡Rz˜h†µ@"	‡xµdeßAA"	‡„ÎÄ[êÁ@"	‡ª[{`€@"	‡ÔÒ`ÿ¿k@"	‡öÊÉÀk@"	ˆ¶t¡U@"	ˆœ“£¦iƒ@"	‰72ü?j@"	‰=pÐ)…@"	‰O(½|UA"	Šv¼1î@"	Š:‘=!y@"	ŠÄÇˆ€¡@"	‹8®FÅê@"	Œ+§_ÇØ@"	ŒMróÈ5@"	ŒÏ•ð÷z@"	Œêbú»³ˆ@"	;:.&Ö@"	k{2QaA"	žF>ÿ¿k@"	-ýÌÀk@"	Š(AW€@"	Ñ‡c¬@"	‘GÕ÷õCA"	‘iðzçøƒ@"	‘³Û½’@"	‘¾†Wnf–@"	“
+"‰Q¥A"	”\l7@ûÓ@"	•W€O	N¬@"	•ÜÚ5×‰@"	–.‘$e|@"	—¤£Êà<Ð@"	—¬È l“‡@"	—Å«[yŠ@"	—×/þk¦@"	˜˜°WÑ@"	˜3ØÀk@"	˜Ÿ%l}œ@"	™F3€Ô@"	™t‡×JTz@"	™ÃÖÿük¦@"	™ðHÜEá@"	š=Š.¼™ê@"	šì9
+œ…@"	›IM@j@"	›Æwá®‚@"	œM—s	‚@"	œŸv§Ã¬@"	rÙJÙÊ†@"	»Ô¤Žï¾@"	üÕäA¦@"	žj¥ ÌÚä@"	žfqd@"	žÌ½rÛöƒ@"	žåFZß@"	Ÿ†vè õ@"	 #O5{Nz@"	 †0"g`ô@"	¡Œ[(Ç’@"	¡q†aTá@"	¡I²Zó@"	¡¾èço¤@"	¢Xéê@"	¢a³i†@"	£Û„Ï™@"	£%÷LLš€@"	£@%2ä†@"	¤2ØAXÂ @"	¥dÇ×µ@"	¥%N5…@"	¥•:(¸¼Ì@"	¥˜È/ü@"	¥½÷G„Ù@"	¦v3kž0ã@"	¦~ÙÜ‡šA"	¦¢5<¥Õ@"	§(µÒZ€@"	§ªæÍœÌÏ@"	§°ö’¦.€@"	¨%/‘äç@"	¨&ª|ÿ?j@"	¨qcØy~Ü@"	¨[žE>÷@"	¨È’–9Š@"	©zø±Å@"	©Ï8 ûk¦@"	©ù$‰ÛFA"	ª3Å£{@"	ªÃhó†Æ@"	ª¥­JfBÃ@"	ªêYB‚@"	ªòÀ<×@"	«^!3Saá@"	« Ö•ÎŒ›@"	¬E ú¤@"	¬ƒ§ØlÉ@"	¬Ÿ ÕnM@"	­.ç!û?j@"	­`Í1OÄ@"	­½\kÈ¯«@"	­úš¯OÌ6A"	®ãš‡’”@"	®xä(Ù@"	®ÊÿhòÍ¢@"	®ÓÑFA"	®Ö&’b°í@"	¯Îá¬@?z@"	¯Ø¤RÑÅ@"	¯ñ‘n£¦@"	°¯VÖ¬q…@"	°²~®l¦@"	°Âó…OÄ@"	°Û$ ‚t@"	±&ÜUøð9A"	²¾ª³z@"	³ã1ÜmÍê@"	´ãqÜu@"	µðƒ½¥†{@"	¶CŒµ²Ô @"	¶›ÚgP‚ò@"	¶³¬nãéå@"	¶ów€h…@"	¹$*xÔZÄ@"	¹V´6„@"	¹øðNš¸@"	ºN÷¤@"	ºB!Kº€@"	ºuRŸl¦@"	»UŽ]æhÄ@"	»’ŠC€¤@"	»Åì?w
+°@"	¼9[!ˆGŽ@"	½(þº l¦@"	½Oú 3Sá@"	½Š¡5u‚|@"	½´o-t}{@"	¾„¾¾7A"	¾‹&W8hä@"	¿åÚt¥žA"	¿÷ˆž.¸@"	ÀD&°~@"	À]÷­T'¤@"	Àh~Ñ÷±³@"	À°}ï›~@"	ÀÐªÊn@"	ÀßÄcõ@"	ÁÜËàÌ–@"	Â}´E‰@"	Ãn‚%£ã‚@"	Ã¤q…ëGè@"	Ä#>Žl¦@"	Ä^Ç¨£@"	ÅQUÎù"Ã@"	ÅiIFCŽ@"	ÆZ(
+#Ì@"	Æ÷46äøš@"	Ç%ä¸2“@"	ÈÞäBà€@"	È-0ù÷ì@"	È3§ìþ¿k@"	ÈG‘Þ|@"	ÈR}l¦@"	È®ØüØ@"	Èñ#y?ƒ@"	È¿!œŠë@"	ÉZW;~@"	ÊB£!ÍÏ‰@"	ÊwÅÑl¦@"	ÊëÜý¯•@"	ËÙtJÈ@"	Ë´ŽÅ‡ÓÄ@"	Ì“Ixmi@"	ÌÀësÉò…@"	ÍQÏ¾‚™’@"	ÍuBÿ¿k@"	Î1®Pì®@"	Î7' Àk@"	ÎyÊ®Þ@"	Îyc P*A"	ÎÔo0ÿk¦@"	Ð´¼5ÓÝ@"	ÐX3õá«@"	Ð¡~Œò{»@"	Ð¤Œ	Hn•@"	ÐÌS‘4€@"	Ñ•?C7A"	ÑGtCÅý@"	Ñ¶#[ÀÙ¢@"	Ò(ÿA~@"	Ò’Lyç~@"	Ó%†Ê?z@"	Óå³YÞ¾‰@"	Óè;¶€¤@"	ÕazÌmOA"	ÕØ9¢·®~@"	ÕìP[´–@"	Õî~2º-Ž@"	Ö¨p?z@"	Ö®³ÿC@"	ÖäAý?j@"	×e£.ô‡@"	Ø,¡\¿k@"	ØÉº¢CÒˆ@"	ØÓGÙÎèü@"	Øâ‹½úŽ@"	Ù5#„ø º@"	Ù@Ú66ñ@"	Ùùz€c|@"	Ú+b¦ííÓ@"	Û@„%Å7A"	ÛQ×V‹Å@"	ÛTšù7Å@"	Û¤~;æá2A"	ÛÛPÌÿ¿k@"	ÜJ¨UÌ€@"	Ü7w€A"	ÜÚµ'f"A"	Üòê<]º@"	Ý$ b+ÈÙ@"	Ý(6Ð@"	Þ&ºþgày@"	ß.Ç¼±ñ@"	ß9î'ªB‘@"	àSðÍaìñ@"	à©*qÔ,Í@"	á¤ïÄä‚@"	áþ8æ÷"Ã@"	â{Ð=ÃÒå@"	â°¼lÀk@"	ãREâDFç@"	ã¹™ Àk@"	ä>‚l­@"	äFh›Jà@"	äM`ÿ¿k@"	åE,Ü@"	åž*ÿî&Ã@"	å®AhÞ@"	åÁJŽ„Ö@"	åÆv©ì®A"	æEH¤@ˆ@"	æXžMFÒ@"	æ#ThJX¦@"	æ$CH Ž‚@"	æIÍíOÄ@"	ç?ˆf	A"	çg‘|0¤Ç@"	çz˜É5“@"	çÚ³ÍÂ7´@"	èŒûÐˆ@"	è¦>Ñ~HÝ@"	è©ÉŸO(ê@"	é*/ð´@"	é¨l~­•„@"	êy¢Ç¼å@"	êwGh¡é@"	ê®[†WêÁ@"	êÆ^ƒ€¤@"	ë¢ªwå-Ì@"	ì,’%Æèm@"	ìçD¾öƒñ@"	í	¦Æ©Ò@"	í(‡Íêl¦@"	íé“€>À@"	ïðû°ÊÅ@"	ïWÆ:Ó§@"	ð
+ÚÉn…@"	ðKwþ¿k@"	ðzî¦Í@"	ðÙ'Ò.ÏÌ@"	ñCÓé>u@"	ñM(ÓðÙ@"	ò†jzã@"	ò³»ýk¦@"	ò7>Â@"	ò$·<rÈ@"	ò Åð!µ@"	óÍ‘‹CJÅ@"	ôHêË…@"	ô ÃÝ:!y@"	ô+Ù=Ë$¼@"	ô?ü„2A"	ô‘ï‹šLÐ@"	ôÓ‘AÕ@"	õñØ½'SÐ@"	ö6gíb€@"	÷´;rÊTô@"	øüÊ
+%ê@"	øÅO½Ù@"	ø˜ô}ƒoA"	øå Z¸A"	ùÍb
+l¦@"	ùøÒd BÈ@"	ú)£¦^Ð@"	ûïLUÄ@"	û´%þ@"	ü~$ü¤@"	ü¥›]+…@"	ý,9Lüôé@"	ýáEâJ@"	ý–©ê^"Ü@"	ýÞô l¦@"	þÛ^ßÿM‚@"	þñc#Y•é@"	ÿ[mÀk@"	ÿ S;ÓÑ@"  " " " " " " " " 	" 
+" " " " " " " " " " #" $" %" (" )" 7" Z" d" {" €" €" €d" €Š›" €’" €”U" €™" €¡Â" €²" €´)" €»" €ÎÍ" €á" €éÍ" €ìY" €í" €ñ" €ô" €õ$" €ü" €ý" €ÿ" " 	" ž" Å" ÎÍ" ÛÍ" ‚" ‚" ‚" ‚›" ‚ÎÍ" ‚ãÍ" ‚äÍ" ƒ" ƒ" ƒ›" ƒÎÍ" ƒãÍ" ƒñ" „" „" „" „" „" „ˆ!" „ŠJ" „Ž" „”" „—" „" „­û" „³M" „µ" „À" „Ã" „ÎÍ" „Ï" „Ó!" „ã" „ãÍ" „î" „ò" „õ" „ý" …" …" …(" …ÎÍ" …ãÍ" …ê" †" †" †
+" †)" †º" †ÎÍ" ‡" ‡ÎÍ" ˆ" ˆ" ˆ'" ˆ(" ˆ)" ˆ€" ˆ[" ˆ–'" ˆ¨!" ˆ®µ" ˆ»#" ˆ½" ˆÂ)" ˆÇ" ˆË" ˆÏF" ˆÕ" ˆåG" ˆé" ˆë" ˆì" ˆð"" ˆô" ‰" ‰	" ‰(" ‰)" ‰ã" ‰êÍ" Š" Š" ŠU" Šá" ‹" ‹" ‹
+" ‹" ‹!" ‹U" Œ" Œ" Œ" Œ" ŒU" Œ„'" Œ…" Œ‰" Œ‹" Œ•" Œ˜" Œœ¡" Œ¤" Œ©#" Œ±" Œµ" Œº" Œ¾N" Œ¿V" ŒÄû" ŒÊ" ŒÎ" Œ×" Œ×5" Œá!" Œæ" ŒêÍ" Œì`" Œù" Œû" " U" È" Ž" Ž" ŽU" ŽÊ" " " U" €" á" " U" €" ‘%" –" š"" ²" »" ¼" ¿" Î" ÐÍ" Ó" Ù" Ú" á" ã" å"" è!" îQ" ø$" ‘" ‘U" ‘ü–" ’" ’U" ’ÖÍ" “" “" “'" “2" “U" “Å" “ÖÍ" ”" ”" ”'" ”U" ”‚=" ”“" ”" ”ž#" ” " ”¤:" ”ª" ”«'" ”³" ”¶" ”¹" ”¼" ”Å" ”Æ" ”Î" ”Ï" ”Õ" ”Ö!" ”ÖÍ" ”Û" ”âÍ" ”å" ”öY" ”ú" •(" •U" •Å" •âÍ" –" –(" –U" –›" –Å" –âÍ" —" —" —" —" —U" —›" —Å" —âÍ" —ù" ˜" ˜" ˜&" ˜)" ˜U" ˜u" ˜…" ˜‰$" ˜Ž" ˜›" ˜›±" ˜ž" ˜¡" ˜¬" ˜¹" ˜¾n" ˜Â*" ˜ÃÂ" ˜Ê" ˜Ö" ˜×
+" ˜×‡" ˜Ú"" ˜âÍ" ˜éå" ™
+" ™#" ™ˆ" ™›" ™äÍ" š(" š)" š›" šäÍ" šù" ›$" ›&" ›'" ›)" ››" ›ÖÍ" ›Û" ›ê" œ" œ'" œˆ" œŽ" œ" œ›" œ¤." œ¨N" œ®" œ´" œ¶" œ·I" œ¹ì" œ»Í" œÄ" œÍ’" œÔ" œÝ" œá"" œâÍ" œã" œè" œõ" (" Å" âÍ" ž(" ž›" žÅ" žâÍ" Ÿ" Ÿ
+" Ÿ›" ŸÅ" ŸâÍ"  "  "  €"  "  ›"  £ "  ±"  ´v"  ½"  Ãq"  Å"  ×­"  Ý"  âÍ"  ãÍ"  æ"  è	"  ü" ¡(" ¡›" ¡Å" ¡ØÍ" ¡âÍ" ¡å" ¢
+" ¢&" ¢›" ¢âÍ" ¢å" £
+" £'" £›" £âÍ" £å" ¤" ¤" ¤" ¤&" ¤'" ¤ˆ#" ¤)" ¤›" ¤ " ¤¸^" ¤¸©" ¤¹" ¤Å" ¤Æ" ¤Ê&" ¤Í%" ¤ÔÍ" ¤Ö™" ¤âÍ" ¤ä" ¤å" ¤æ%" ¤éˆ" ¤ì
+" ¤òS" ¥ " ¥(" ¥›" ¥ÔÍ" ¥âÍ" ¥å" ¦(" ¦›" ¦ØÍ" ¦âÍ" ¦ã" ¦å" §" §›" §å" ¨" ¨
+" ¨‘" ¨”" ¨›" ¨›" ¨Ÿ&" ¨¥" ¨¬*" ¨®" ¨´€" ¨¹" ¨Ë" ¨Ô%" ¨Ú#" ¨á" ¨âÍ" ¨å" ¨é" ¨ù:" ¨ú" ¨û" ¨ü " ©›" ©ÏÍ" ©âÍ" ©å" ©ë" ©ì" ª" ª" ª…" ª›" ªÏÍ" ªâÍ" ªå" ªþ" «" «'" «›" «Å" «ÏÍ" «ØÍ" «âÍ" «å" ¬" ¬'" ¬(" ¬„" ¬‹" ¬Œ" ¬”" ¬™"" ¬›" ¬£" ¬¤" ¬¥" ¬§" ¬¯#" ¬Å" ¬ÎÍ" ¬ÏÍ" ¬Ñ " ¬Ô" ¬ØÍ" ¬Ü" ¬âv" ¬âÍ" ¬ã" ¬å" ¬ê " ¬ò" ¬ù" ¬ú#" ­" ­
+" ­(" ­›" ­Å" ­Ì" ­ÎÍ" ­ÏÍ" ­âÍ" ­å" ®(" ®Å" ®ÎÍ" ®ÏÍ" ®ÔÍ" ®âÍ" ®å" ¯" ¯›" ¯¤" ¯Å" ¯ÎÍ" ¯ÏÍ" ¯å" °" °„#" °“" °›" °¡*" °¨”" °²" °µ" °º*" °½)" °À(" °Å" °ÎÍ" °ÏÍ" °Û" °ãx" °å" °é" °ù" °ú" °ú" ±(" ±›" ±Å" ±ÎÍ" ±ÏÍ" ±äÍ" ±å" ²›" ²º" ²Å" ²ËÍ" ²ÎÍ" ²ÏÍ" ²ÔÍ" ²âÍ" ³" ³'" ³›" ³º" ³Å" ³ËÍ" ³ÎÍ" ³ÏÍ" ³Ó" ³ÔÍ" ´" ´" ´" ´" ´›" ´£" ´¦â" ´¯" ´°" ´¹" ´Â" ´Å" ´È" ´Í&" ´ÎÍ" ´ÏÍ" ´Þ" ´ä" ´å" ´ö" µ›" µ¢" µº" µÅ" µÎÍ" µÏÍ" µå" µö" ¶" ¶$" ¶(" ¶›" ¶º" ¶Å" ¶ÎÍ" ¶ÏÍ" ¶Û" ¶å" ·)" ·›" ·º" ·Å" ·ÎÍ" ·ÏÍ" ·å" ¸" ¸" ¸)" ¸0" ¸…" ¸" ¸‘" ¸•œ" ¸›" ¸¡" ¸©" ¸®œ" ¸¯Ž" ¸°" ¸±!" ¸´ " ¸º" ¸º" ¸Å" ¸ËÍ" ¸Î" ¸ÎÍ" ¸ÏÍ" ¸Ïß" ¸Õö" ¸à"" ¸ä" ¸å" ¸æ " ¸ç" ¸õ" ¹" ¹" ¹›" ¹§H" ¹Å" ¹ËÍ" ¹ÎÍ" ¹ÏÍ" ¹å" ¹ï" º›" ºÅ" ºÎÍ" ºÏÍ" ºÕÍ" ºáÍ" ºå" ºîÍ" »	" »º" »Å" »ÎÍ" »ÏÍ" »ÕÍ" »áÍ" »å" »é" »îÍ" ¼+" ¼„" ¼†!" ¼ˆ" ¼Œ" ¼Ž" ¼–$" ¼š" ¼*" ¼¢9" ¼«" ¼®" ¼º" ¼º" ¼ÄO" ¼Å" ¼Ì" ¼ÎÍ" ¼ÏÍ" ¼Ð" ¼Ô " ¼ÕÍ" ¼Ö" ¼×" ¼ß" ¼áÍ" ¼å" ¼í " ¼ík" ½º" ½ÎÍ" ½ÏÍ" ½ÕÍ" ½çÍ" ¾	" ¾(" ¾›" ¾º" ¾ÎÍ" ¾ÏÍ" ¾ÕÍ" ¾çÍ" ¿" ¿" ¿›" ¿°" ¿º" ¿ÎÍ" ¿ÏÍ" ¿ÕÍ" À
+" ÀI" À%" À‚" Àƒ" À…Ø" À!" Àš»" À£¬" Àº" ÀÅ" ÀÎÍ" ÀÏÍ" ÀÕÍ" ÀÛ " Àå%" Àñ!" Àõ" Àõ(" Àû&" Á" Á	" ÁI" ÁÎÍ" ÁÕÍ" ÁçÍ" Â" Â" ÂI" ÂÂÍ" ÂÎÍ" ÂÕÍ" Âå" ÂçÍ" Ã" ÃI" Ã­" Ãº" ÃÎÍ" ÃÕÍ" Ãå" ÃçÍ" Ä" Ä" Ä" Ä)" Äˆ" Äˆ%" Ä‹$" ÄŒ" Ä‘Ñ" Ä£" Ä¨" Ä¬" Ä­!" Ä´'" Äº" Ä¼" ÄÃ"" ÄÎÍ" ÄÏ" ÄÑ" ÄÕÍ" ÄÝu" ÄÞ" Äå" ÄçÍ" Äí" Äð" Äð^" Äñ" Å" Å(" ÅÎÍ" ÅÕÍ" ÅÛÍ" ÅÝÍ" Åå" Æ	" Æ(" Æº" ÆÎÍ" ÆÕÍ" ÆÛÍ" Æå" ÆçÍ" Ç	" Ç
+" ÇÉÍ" ÇÎÍ" ÇÕÍ" ÇÛÍ" Çå" ÇçÍ" È" È" È3" ÈŽ" È”" ÈŸ(" È¡" È£" È§" È¨%" È°" È²" È¿" ÈÄ" ÈÉÍ" ÈËC" ÈÍ!" ÈÍl" ÈÎÍ" ÈÏ" ÈÐ" ÈÐk" ÈÕÍ" ÈÙ" ÈÚ%" ÈÛÍ" ÈÝÍ" Èã	" Èå" ÈçÍ" Èù#" Èü	" É" É(" ÉÉÍ" ÉÎÍ" ÉÕÍ" ÉÛ" ÉÛÍ" Éå" Ê" ÊÉÍ" ÊÎÍ" ÊÕÍ" ÊÛÍ" Êå" Êç" Ë" Ë" ËÉÍ" ËÎÍ" ËÕÍ" ËÛÍ" Ëå" ËñÍ" Ì" Ì‡" ÌŽ" Ì•" Ì§" Ìª" Ìµ#" Ì»!" ÌÀ0" ÌÆ" ÌÉÍ" ÌÍ" ÌÎÍ" ÌÐ" ÌÓ" ÌÔl" ÌÕÍ" Ìâ" Ìã" Ìå" ÌñÍ" Ìò" Ìú%" Ìü" Í(" ÍºÍ" ÍÀÍ" ÍÉÍ" ÍÎÍ" ÍÕÍ" Íå" Íö" Î	" Î(" ÎÀÍ" ÎÉÍ" ÎÎÍ" ÎÕÍ" Îå" ÎçÍ" Ï" Ï" ÏÀÍ" ÏÉÍ" ÏÎÍ" ÏÕÍ" Ïå" Ð" Ð(" Ð…" Ð†" Ð›." Ð¥" Ð»" ÐÀÍ" ÐÉÍ" ÐÕÍ" ÐÖ" Ðå" Ðå&" Ðæ" Ðè%" Ðë$" ÐîÍ" Ðô!" Ðõ" ÑºÍ" ÑÀÍ" ÑÉÍ" ÑÕÍ" Ñå" ÑåÍ" ÑîÍ" Ò" Ò(" ÒºÍ" ÒÀÍ" ÒÉÍ" ÒÕÍ" ÒâÍ" Òå" ÒåÍ" ÒîÍ" Ó(" ÓÀÍ" ÓÉÍ" ÓÕÍ" ÓâÍ" Óå" ÓîÍ" Ô" Ô" Ô" Ô‰" ÔŽ$" Ô4" Ô‘#" Ô“" ÔŸ" Ô " Ô¥-" Ô§o" Ô¾" ÔÀÍ" ÔÆ"" ÔÊ)" ÔÕÍ" ÔÛ" ÔÞ" Ôß;" Ôá" Ôå" Ôå " Ôî" Õ" ÕÀÍ" ÕÕÍ" Õå" ÕîÍ" Ö" ÖÀÍ" ÖÕÍ" ÖâÍ" Öå" ÖîÍ" Öÿ" ×" ×" ×—" ×©" ×ÀÍ" ×Ç" ×ÕÍ" ×âÍ" ×å" Ø" Ø" Ø€" ØƒÀ" Ø‹" ØŽ" ØÕ" Ø•$" Øš" Ø" Ø§" Ø²" Øº9" ØÀÍ" ØÃ" ØÕÍ" ØÛ" ØÛÄ" ØâÍ" Øå" Øå" Øô" Øú" Øþ3" Ù%" Ùš" Ù" ÙÀÍ" ÙÕÍ" ÙÛÍ" Ùã" Ùå" Ú" Ú" Ú" Ú" Úš" ÚÀÍ" ÚÕÍ" ÚÛÍ" Úå" Ûˆ" Ûš" ÛÀÍ" ÛÄ" ÛÕÍ" ÛÛÍ" Ûå" ÛðÍ" Ü" Ü" Ü%" Ü€" Ü" Ü„" Üˆ" ÜŠ*" Ü" Ü’" Ü”" Ü—" Ü˜" Üš" Ü›" Ü" Ü " Ü¬'" Ü±" Ü·" ÜÀÍ" ÜÁ " ÜÔ"" ÜÕ" ÜÕÍ" ÜÛÍ" Üå" Üû" Ýˆ" Ýš" ÝÀÍ" ÝÉÍ" ÝÕÍ" ÝÛÍ" Ýë" Þˆ" Þ“" Þš" ÞÀÍ" ÞÉÍ" ÞËÍ" ÞÕÍ" ÞÛÍ" Þï" ß" ß" ß" ß" ß"" ßˆ" ßš" ßÀÍ" ßËÍ" ßÕÍ" ß×Í" ßÛÍ" à" à#" à]" à†" àˆ" àš" àœ" àŸ" à®" àµ" à¸" àÀÍ" àÈ " àÉ(" àÐ" àÓ-" àÔ" àÔ" àÕÍ" àÙ" àÛÍ" àÝÐ" àß)" àâ" àé" àí" á" á" á" á$" áˆ" áš" áÉÍ" áÕÍ" áÛÍ" â" â
+" â(" âˆ" âš" âÕÍ" âÛÍ" âå" ã" ãˆ" ãš" ãÀÍ" ãÇ" ãÕÍ" ã×Í" ãÛÍ" ãæÍ" ä" ä" ä(" äˆ" äš" ä j" ä¡" ä§%" ä¯" ä±C" äÀÍ" äÆ#" äË" äÔ" äÕ" äÕÍ" ä×" äÚ
+" äÛÍ" äß#" äæÍ" äè " äú" å!" å(" åˆ" åš" åÀÍ" åÛÍ" æ" æ" æˆ" æÀÍ" æÛÍ" æè" ç
+" çˆ" çÀÍ" çÛÍ" è" è" è(" è„" è…"" è†" èˆ" èŠ" è›#" è§" è©" è©“" è²" èÀÍ" èÌ" èÒ" èÛÍ" èß" èçD" èê*" èî" èó" èø" èø”" èù" èþ" é" é(" éˆ" éÈ" éÛÍ" éã" ê" ê" êˆ" êÛÍ" êâÍ" ë" ë" ë	" ë" ëˆ" ëÍÍ" ëÕÍ" ëÛÍ" ëâÍ" ëñÍ" ì" ì…" ìˆ" ìŽ" ìØ" ì—" ì¤" ì¯'" ì²?" ì¼" ìÃ" ìÅ" ìÍ" ìÕÍ" ìâÍ" ìæ" ìçª" ìñ" ìñÍ" í" íˆ" íÕÍ" î" îˆ" îÕÍ" îÞ" ï" ï" ï2" ïÕÍ" ïñÍ" ð" ð(" ðŽÂ" ð" ð“	" ðŸ" ð¢" ð¨4" ð´b" ð·" ð¹&" ðÃ" ðÍÍ" ðÕÍ" ðÞ" ðì" ðò" ðõ+" ð÷Ñ" ðù" ðû" ñ(" ñÍÍ" ñÕÍ" ñÛÍ" ò" ò" òÆÍ" òÕÍ" òÛÍ" òãÍ" ó" ó" ó" ó¹" óÍÍ" óÕÍ" óÛÍ" óßÍ" óâÍ" ô" ô" ô" ô
+" ô!" ô(" ôN" ôŒ" ô™3" ôš"" ô¡" ô¢" ô£" ô¤Í" ô¨" ô©" ô¯" ô¹ " ô¼" ôÊ" ôË" ôËL" ôÍ" ôÍÍ" ôÕÍ" ôÛÍ" ôßÍ" ôá" ôâÍ" ôæ" ôê" õ" õ" õÀÍ" õÍÍ" õÕÍ" õÛÍ" õÜ" õßÍ" õâÍ" õãÍ" õèÍ" ö" ö" ö%" ö'" öÀÍ" öÍÍ" öÕÍ" öÛÍ" ößÍ" öâÍ" ÷" ÷(" ÷ÍÍ" ÷ÕÍ" ÷ßÍ" ÷âÍ" ÷è" ø" ø" ø(" øn" ø€" ø‡" øŽ" øœ" ø¢*" ø®" ø¶" ø¸" ø¹" øº;" øÀ" øÀ " øÀÍ" øÅ" øÉ" øÍÍ" øÑ" øÛ" øÛÍ" øßÍ" øâ" øâÍ" øò " øô" ù'" ùÍÍ" ùÛÍ" ùÞ" ùßÍ" ùâÍ" ú" ú" ú" úÍÍ" úßÍ" û" û" ûÍÍ" ûßÍ" ü" ü" ü" ü*" üŒ#" ü˜" üºN" ü¼" üÀ°" üÉ" üÌ" üÍÍ" üÜ" üÞ" üßÍ" üë" üí$" ý" ý(" ý*" ýÈ" ýÍÍ" ýì" ýõ" þ" þ" þÄ" þÈ" þÍ" þÍÍ" þÖÍ" ÿ" ÿ'" ÿÍÍ" ÿÖÍ" ÿèÍ² ˆž!ûã‰‹‹	
+‹œ¯
+‹Éýº,Î °À‹žÔ‹Ô™ “!‹"‹#‹$ž%‹&‹'ø(Â)*‹+‹,‹-.)/Œ01X2;3“4àïñÍ"	êŸ*+ ½¶3Àk5 ßÓ éœ!ûã†‹	
+‹œ¯
+‹Éýº,Î °À‹žô‹ô™ ¤!‹"‹#‹$ž%‹&‹'ø(Â)*‹+‹,‹-.)/Œ01X2;3¾4…ëñÍ"7	øŸŠ îŒ  ¨
+ ¹ ÚÉŸ  ) Ïl64¿¾µ,ŸÀ• Òƒ!ûã€ã‹	
+‹¯‹ÉøÇÎ ¯5ÌÀ‹”­‹­à ˜!‹"‹#‹$”%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3ù4Ì¾çÍ"	ŸB  ÊÒ‡ yé%ãÍ Ÿ¿› É–!ûãªã‹	
+‹Ü‹ÉøÇÎ ¯5ÌÁ8˜9×‹šù‹ù˜ ˜!‹"‹#‹$š%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3«4×ÓîÍ"	œ!Ÿ2 Þ…§Ë#_^?¿› Â•!ûã©ã‹	
+‹¯‹ÉøÇÎ ¯5ÌÁ8˜9×‹ ž‹ž˜ ˜!‹"‹#‹$ %‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3”4§ÒîÍ"	–Ÿ2]@$`¨ÌïÉ ŸÞ– §™!ûã“µ‹	
+‹¼‹Éø£Î ¯Á8˜9×œý‹ý½ ý!‹"‹#‹$œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6b7ÿ3Á4èÛðÍ"<	ú0Ÿš^xp(¬<³â'r[!&k§Ã9!™5¿mQDƒ-»”A+ˆ–Ÿ¤ ü!ûãˆ†‹	
+‹Ñ‹É²¯,Î °À‹’‹™ ¥!‹"‹#‹$’%‹&‹'ø(Â)*‹+‹,‹-.)/Œ01X2;3ð4ÁìñÍ"	Ÿ*Î¢ Âš!ûã†¿:;	å<=+>,?Î@ A°
+‹ƒ‹É²+,Î °À‹¢§Ÿò™ ¿!‹"‹#‹$¡%Œ&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;3‰4íÛÍ" 	 –Jîx’JÐÊ²¹	Ÿ  ßð¥ ÀÕ!ûã·Ï:;	ú<=+>,?Î@ A°
+‹Ž‹É‹+,Î °Á8™9Ø‹‹¹ƒÿó	 ÷!‹"‹#‹$¤%&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3›4Ú³ÔÍ"?	Æ²!º$¸„ÿŸ ¡
+RND€0j&j(ÀH^$r1\Ó4y4uF£Áš ü–!ûã”¸‹	
+‹Ã‹ÉöŠ
+,Î ¯Bä
+Á8–9ÑC6D.‹‹‹‹‹Ý
+ ô!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ù4å¡ØÍ"	Ÿ–"J WÜ  h;2™| U8  kÇ® µ’!ûã’â€:;	÷<Š
+=>,?Î@ A°
+‹Ýš‹ÉÝŠ
+,Î °Á8–9ÑC4D.‹‹·¨¥Ý
+ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3«4¢þÖÍ"	–" l  kÃ« ¹“!ûã“â‘:;	ö<Š
+=>,?Î@ A°
+‹Á
+‹ÉÏŠ
+,Î °Á8–9ÑC5D.‹‹··´Ý
+ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3»4¥ÿÖÍ"	g–" l5  k­” Èà!ûã›¸‹	
+‹‹É¢”
+¡5ìÁ8™9Ø‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Œ4’èÀÍ"	Ÿ¤$Z"
+Qº’ ø!ûãµ·‹	
+‹Ž‹É‹+,Î °Á8š9Ù‹Ê‹Êó	 ÷!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3€4Œ¸ËÍ"	Ÿ : å
+( Ü
+	lî š Ò® Éú!ûã´â”:;	õ<¨=>,?Î@ A°
+‹‰
+›‹É®¨,Î °Á8”9èC.D.‹‹þÈù˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ª4ã‚äÍ"	1ø9:.^T¤S*‡F ×´– ’ù!ûã¶â‹	
+‹‰
+›‹É®¨,Î °Á8š9Ù‹‹±‹±˜ ·
+!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3·4Â¹ËÍ"	ƒ–:"‚ Øí aÍ« ãÏ!ûã¹â:;	ö<¨=>,?Î@ A°
+‹†‹ÉÏ¨,Î °Á8”9èC.D0‹‹þÇï˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Š4ÃÕÀÍ"	=2NžS.‰J› /ˆE¯’ ¥Ò!ûã¸·‹	
+‹Ž‹É‹+,Î °Á8š9Ù‹‹š‹šó	 ÷!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ù4¥ÔÍ"	‡Š>"œb  ýÁ¦ ™Ñ!ûã·äÜ:;	ë<Ë=>,?Î@ A°
+‹÷‹ÉÙ+*Î ²Á8š9Ù‹“Ì‹Ìª ¹!‹"‹#‹$“%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ú4â¤ÔÍ"	‹ˆ@ ˜  —Æª Ðú!ûã„µÂ:;	Œ<	=Å>,?Î@ A°
+‹à‹Éæ+,
+ µÀ89™C/D.‹ŒêÏ·’ Ú
+!‹"‹#‹$Œ%Œ&‹'ø(Â)*‹+‹,‹-.)/Œ01X2;3÷4˜ÞËÍ"	„
+Ÿ °‹ ­±– Üû!ûã…µ‹	
+‹à‹Éæ+,
+ µÀ89™C0D.‹Œê‹ê’ Ú
+!‹"‹#‹$Œ%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;3“4ÁßËÍ"	øŒ À‹± “!ûã‡ã‹	
+‹Ö
+‹Éýº,Î °À‹¸‹¸™ ˜!‹"‹#‹$%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;3±4°‰êÍ"	Êö2ºöd*€¥é ¨ åü!ûã†â‹	
+‹ç
+‹É³	Å,Î °À‹‹÷‹÷™ ˜!‹"‹#‹$‹%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;3ì4ÇëÍÍ"	´Ð¦<§µ ²Ä!ûãƒ†‹	
+‹ƒ‹É²+,Î °À‹Ž¥‹¥™ ¥!‹"‹#‹$Ž%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;3ò4—ÑºÍ"	 Î:Êê <(ŽíŸ  ÇÀ¡ ‰Ã!ûã‚âÜ:;	”<	=Å>,?Î@ A°
+‹ç
+‹É³	Å,Î °À‹‹â»³™ ˜!‹"‹#‹$‹%Œ&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;34ûÍºÍ"	ÆŒ*¨ R<Ç¿¡ ÓÐ!ûãŒâñ:;	˜<	=Å>,?Î@ A°
+‹ç
+‹É³	Å,Î °À‹ŒÍšø™ ·
+!‹"‹#‹$Œ%Œ&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;3Ã4†ÐÍ"	îš"È4°\Ãµ µÔ!ûãâ‹	
+‹¦‹É¼	Å,Î °5ùÀ‹ŒžŸ¾à ·
+!‹"‹#‹$Œ%Œ&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;3¨4ò²ÔÍ"	¾¦:Ä.ÌF
+F•ÏI°’ ¤å!ûã‹ã‹	
+‹¦‹ÉøÇÎ ¯À‹‹Ã‹Ãà ˜!‹"‹#‹$‹%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3²4†òÆÍ"	 œ"Ø%ËcQ§¯ ñ™!ûãã‹	
+‹¹º‹Éý	Å,Î °À‹‹¼‹¼à ˜!‹"‹#‹$‹%‹&‹'ø(Â)*‹+‹,‹-.)/‹01X2;3¡4¡¬ØÍ"	Œ
+È*² Q ±Ç¤ »Å!ûãŠâ÷:;	¤<	=Å>,?Î@ A°
+‹¦‹É¼	Å,Î °5ùÀ‹­¤÷™ ·
+!‹"‹#‹$%&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;3…4ÿÒºÍ"	²	þ2–,ŠdÜóS Ç¤ Û˜!ûãŽâþ:;	¨<	=Å>,?Î@ A°
+‹¹º‹Éý	Å,Î °À‹‹þñ¦™ ·
+!‹"‹#‹$Œ%Œ&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;3ø4ÿ«ØÍ"	Œ
+È2ô ˆÈÛ Ì’ ¸!ûã»ä‹	
+‹÷‹ÉÙ+*Î ²Á8˜9×‹‹‹‹‹½ ê!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3®4èŒêÍ".	 œrœ
+È 6”®ZŒÛdÓ ã Ã¯+‘Õœ ×Á!ûã±µ‹	
+‹«‹ÉµÅ»#·Á8œ9›C.D/‹‹ˆ‹ˆ½ ý!‹"‹#‹$”%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3È4©õßÍ"-	¼¨j¶Êþ‘œ[’1lGì˜¿?cY‹XyáÏÀœ éÃ!ûã³µ‹	
+‹«‹ÉµÅ»#·Á8œ9›C0D/‹‹ã‹ã½ ý!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3¬4‡÷ßÍ"	ª®2¤êÒúI…&)±’ –Ç!ûãºä‹	
+‹÷‹ÉÙ+*Î ²Á8œ9›‹‹‹‹‹ª ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Œ4¦ûßÍ"	Æð"ÐâWz“­Çª ª—!ûã•ã©:;	³<Ë=>,?Î@ A°
+‹Ë‹É±Š
+,Î °Bã
+Á8–9Ñ‹‹¼‹¼Ý
+ ˜!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ž4Ê¦ØÍ"	Ð¾!*5`/	 g€– õ÷!ûãž¸‹	
+‹ì‹É½Ë,Î °BøÁ8¢9ç‹‹‹‹‹Ä ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¬4 ãÍ"^	¸²!ÒE¤3v3zWÎq2]#·Ci'k'}-IEY! Kš{4B 8
+êb \+2=ZÏg	÷JœFMº#./GeSo6_«“ ´Þ!ûã™¸‹	
+‹ú‹É›Ë,Î °Á8™9Ø‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‰4óæÀÍ"	Jü$~./²– ¹ß!ûãš¸‹	
+‹ª€‹É€Ë,Î °Á8™9Ø‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3˜4ÜçÀÍ"	EÆ$*FJCM°— ¯Ý!ûã˜¸‹	
+‹ð‹ÉÖZÅ¿
+ ´5‹Á8™9Ø‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ò4ÁåÀÍ"	Èª%l(i%¯– žÜ!ûã—¸‹	
+‹Œï‹Éš§&,Î °Á8™9Ø‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¤4ÄäÀÍ"	´Ò%j(i'´™ ŽÛ!ûã–¸‹	
+‹óÐ
+‹ÉÝË,Î °5ûÁ8™9Ø‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ì4ÕãÀÍ"	žú%¸D¿G±— øä!ûãœ¸‹	
+‹Ž‹ÉªË,Î °Á8™9ØC1D/‹‹‹‹‹‚ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ì4çÂÂÍ"	ŠÆ$[Ôµ’ ‰Ó!ûã‘·‹	
+‹Ž‹É‹+,Î °Á8™9Ø‹©‹©ó	 ÷!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ä4Ë®ÔÍ"	ŸÔ.2 € FŸ Ñ± šÉ!ûã¡âá:;	î<¨=>,?Î@ A°
+‹í	˜‹É·¨,Î °5ÿÁ8”9èC1D.‹‹þÍþ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ä4àÏÀÍ"	ŠÜ5*°ÞIT8>‘Î® ÄÍ!ûã¥â½:;	â<¨=>,?Î@ A°
+‹Òû‹Éâ¨,Î °Á8”9èC5D.‹‹þ¤¿˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¢4ŸÓÀÍ"	 î2*X†!mX·çÔ’ äõ!ûã²·‹	
+‹Ž‹É‹+,Î °Á8”9è‹‹ú‹úó	 ÷!‹"‹#‹$™%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ž4Ü„ãÍ"6	 º/‚‚–›HÇ¬û$&Ãa˜_–YŽ›ž“L-]QÛ
+Ì® ¦Ê!ûã¢âë:;	ê<¨=>,?Î@ A°
+‹¢
+é
+‹É²¨,Î °Á8”9èC2D.‹‹þ‡¤˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3´4ãÐÀÍ"	êÆ4ÔŠƒj¯ÝÏ± ³Ë!ûã£âÉ:;	è<¨=>,?Î@ A°
+‹Û
+
+‹Éü¨,Î °5ÿÁ8”9èC3D.‹‹þºß˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¸4¢ÑÀÍ"	Ì®3ø¸…jÓ‰Ï± ¼Ì!ûã¤âÃ:;	ä<¨=>,?Î@ A°
+‹ß
+©‹Éš¨,Î °5ýÁ8”9èC4D.‹‹þ¤á˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‚4ˆÒÀÍ"	”3¸èƒj÷·Ì® ¼Ö!ûã­âÅ:;	ç<¨=>,?Î@ A°
+‹ñ
+Ý‹Éÿ¨,Î °Á8”9èC5D0‹‹þºý˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ß4îÜÀÍ"	 6ô´‹rõ³Î® ŠÇ!ûãŸâ‡:;	ó<¨=>,?Î@ A°
+‹³
+¢‹É’¨,Î °Á8”9èC/D.‹‹þîÿ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‘4ÂÍÀÍ"	”ˆ:*Vª•NS£Ï® ’È!ûã â²:;	ð<¨=>,?Î@ A°
+‹÷	ø	‹ÉË¨,Î °Á8”9èC0D.‹‹þ«˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ó4‚ÎÀÍ"	°ê82’x!H/4o:U©Î± òÑ!ûã¨âí:;	ò<¨=>,?Î@ A°
+‹è
+…‹Éë¨,Î °5þÁ8”9èC0D0‹‹þªå˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ô4ÿ×ÀÍ"	´ö;"L–a63M™Î« „Ò!ûã©âç:;	ñ<¨=>,?Î@ A°
+‹Æ‹ÉÓ¨,Î °Á8”9èC1D0‹‹¢±ø˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¼4¨ØÀÍ"	À–;2”„NE$K•,Ë® èÐ!ûã§âŒ:;	ô<¨=>,?Î@ A°
+‹‹‹Éè¨,Î °Á8”9èC/D0‹‹þ°Ò˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3 4µÖÀÍ"	œÄ<"NšQ,C$MÕ® ´ð!ûãÄâÎ:;	å<Ÿ=>,?Î@ A°
+‹žë	‹É²Ÿ,Î °Á8Ž9ø
+C?D/‹‹Ñ‡¾˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Å4éÑÉÍ"	žÂ=B˜¾4l==C‹wõR+Ñ® œÔ!ûã«âÕ:;	í<¨=>,?Î@ A°
+‹¿ü‹É„¨,Î °Á8”9èC3D0‹‹þËã˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‹4’ÚÀÍ"	ô„82ö´{f‹¯OK1Ò® ’Ó!ûãªâª:;	ï<¨=>,?Î@ A°
+‹¾ì‹É´¨,Î °Á8”9èC2D0‹‹þ³Þ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ü4ÙÀÍ"	’à92PŒ°™|“ƒ"-Ì® ¢Õ!ûã¬âÞ:;	é<¨=>,?Î@ A°
+‹±ô‹ÉÛ¨,Î °Á8”9èC4D0‹‹þ™Ç˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¶4‹ÛÀÍ"	‚’7ö´rõ³Ï® ‹ì!ûãÀâÀ:;	â<¿=>,?Î@ A°
+‹¹º‹Éž¿,Î °Á8Ž9ø
+C;D/‹‹Žõ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ô4ÞÍÉÍ"	ö¬=2ð`*D "û?´– íö!ûã³·‹	
+‹ž‹É™¨,Î °Á8”9è‹‹™‹™ó	 ÷!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3 4 …ãÍ"	œ
+Ê2*L_(/-W…Ð® ×Î!ûã¦â®:;	×<¨=>,?Î@ A°
+‹ž‹É™¨,Î °Á8”9èC.D/‹‹þÜƒ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ã4ƒÔÀÍ"	€Ö0*’·
+$KÈ«Ñ± ÛÙ!ûã°â:;	Ù<¨=>,?Î@ A°
+‹Ñ›
+‹ÉÜ¨,Î °5üÁ8”9èC8D0‹‹þé«˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ã4ŠßÀÍ"	¾Ò3*@ÎhÓÅZ1.Ò± ÎØ!ûã¯â¢:;	á<¨=>,?Î@ A°
+‹ÂÃ‹É¨,Î °5üÁ8”9èC7D0‹‹þÔì˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Æ4ÉÞÀÍ"	ª	Â4*ÔÆmZñ±RAË« Æ×!ûã®âÁ:;	ã<¨=>,?Î@ A°
+‹ò‹Éñ¨,Î °Á8”9èC6D0‹‹þ¬Ã˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ƒ4íÝÀÍ"	ž°5"ò²ƒjó³Ë® ëÚ!ûã±â–:;	Ø<¨=>,?Î@ A°
+‹¶
+•‹É¹¨,Î °Á8”9èC9D0‹‹þ¿Ò˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3µ4ÖàÀÍ"	úÆ3"öyd?ÍdË® ¬ÿ!ûãýâþ:;	Ò<ú
+=&>,?Î@ A°
+‹á‚‹É”ú
+&,Î °Á89†C.D.‹‹ðÉ¿˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3õ4ÖóÍÍ"	Ü®0"JŒMG¡Ê« •‡!ûã…	âË:;	Ó<ú
+=&>,?Î@ A°
+‹§
+‹É¨ú
+&,Î °Á89†C.D/‹‹ðŸ•˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3§4ÜûÍÍ"	ø¦3*4äE_ ß&É« ¢ˆ!ûã†	âÔ:;	Ñ<ú
+=&>,?Î@ A°
+‹É‹Éíú
+&,Î °Á89†C/D/‹‹ðö±˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3º4¨üÍÍ"	äþ2"Lðƒ3ã"Å™ €õ!ûãÉä‹	
+‹÷‹É+*Î ²BµÁ8Ž9ø
+‹ù‹ù˜ ¹!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6Y7(3î4êáÉÍ" 	ø¼5R	Ä
+ k K[A ™"Ýg€gÜ® úë!ûã¿âþ:;	à<¿=>,?Î@ A°
+‹Ç°‹ÉÖ¿,Î °Á8Ž9ø
+C:D/‹¡ë¯˜ ·
+!‹"‹#‹$%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3™4‚ÌÉÍ""	Œ	Ì8RW”1
+ï_¡‘š{|eŽqŒqÖ® êê!ûã¾âé:;	ß<¿=>,?Î@ A°
+‹÷¸
+‹É½¿,Î °Á8Ž9ø
+C9D/‹Ž¡Íí˜ ·
+!‹"‹#‹$Ž%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3•4ƒËÉÍ"	þ
+ˆ7Bh€!ÞÓ8	#X“„iÕ® âé!ûã½âá:;	á<¿=>,?Î@ A°
+‹ƒ
+„
+‹ÉŠ¿,Î °Á8Ž9ø
+C8D/‹‹Ö£˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3À4­ÊÉÍ"	Äæ=Jš m3/	"3'Ê« Æï!ûã¾	â:;	Â<º
+=>,?Î@ A°
+‹­‹Éïº
+,Î °Á8’9ˆCGD.‹‹ÙÂ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3·4»ÓÕÍ"	€‚<*‚.*ùrÌ± çƒ!ûã	â­:;	²<ú
+=&>,?Î@ A°
+‹†
+Â
+‹É™ú
+&,Î °5‚Á89†C2D.‹‹ð‡Å˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ñ4­÷ÍÍ"	šÒ/@Èk&C×Æ« ‰…!ûãƒ	â°:;	§<ú
+=&>,?Î@ A°
+‹Ï‹É·ú
+&,Î °Á89†C4D.‹‹ð½Ã˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3²4±ùÍÍ"	ø/@¶o,?·É® ‘†!ûã„	âÂ:;	¥<ú
+=&>,?Î@ A°
+‹¯Û‹ÉÖú
+&,Î °Á89†C5D.‹‹ðÛÉ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3†4îúÍÍ"	„Ü. Âk(?µÉ° ãž!ûãÇâ¨:;	‘<ú
+=Æ>,?Î@ A°
+‹ï
+ð
+‹É…ú
+Æ,Î °Á89ÛC8D.‹‹¢ÀóÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3â4×¶ÎÍ"	ôî) ^5!]Ãª ½›!ûãÄâ¦:;	”<ú
+=Æ>,?Î@ A°
+‹
+‹ÉÊú
+,Î °Á89ÛC5D.‹‹¢ÞÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34Æ³ÎÍ"	 ¤+^ 6]É° Ù!ûãÆâœ:;	’<ú
+=Æ>,?Î@ A°
+‹´
+µ
+‹É¹ú
+Æ,Î °Á89ÛC7D.‹‹¢½€Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Þ4µÎÍ"	Ž *FF'*EEÉ° Ïœ!ûãÅâÃ:;	“<ú
+=Æ>,?Î@ A°
+‹‰ˆ‹Éáú
+Æ,Î °Á89ÛC6D.‹‹¢¦ÇÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34Ï´ÎÍ"	æÊ*FF'*GEÉ° «™!ûãÂâ•:;	˜<ú
+=Æ>,?Î@ A°
+‹–ã‹É˜ú
+Æ,Î °Á89ÛC3D.‹‹¢ÅðÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3õ4þ±ÎÍ"	ð¸,`8aÉ° Ÿ˜!ûãÁâ‰:;	™<ú
+=Æ>,?Î@ A°
+‹¦
+Ü‹É©ú
+Æ,Î °Á89ÛC2D.‹‹¢Ä§Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34ó°ÎÍ"	âð,b8_‹¦ ‘•!ûãàä´:;	´<	=Å>,?Î@ A°
+‹÷‹ÉÙ+*Î ²Á89†‹›ñ‹ñ˜ ¹!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¦4þã×Í"Y	ø´!úò
+t ŽüÊX <F :"{;£í—ñËI‰·¼?’ ’Ž   "Â/Á‹4o*moo ooMÆ­ ‡–!ûã¿âæ:;	<ú
+=Æ>,?Î@ A°
+‹ò‹Éƒú
+Æ,Î °Á89ÛC0D.‹‹¢ï”Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3×4»®ÎÍ"	´Š.:Y9Æ­ —!ûãÀâí:;	›<ú
+=Æ>,?Î@ A°
+‹õ	‹Éàú
+Æ,Î °Á89ÛC1D.‹‹¢ÔóÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3š4†¯ÎÍ"	²Ð-:Y9É° í”!ûã½âÓ:;	 <ú
+=Æ>,?Î@ A°
+‹Ðí‹ÉÛú
+Æ,Î °Á89ÛC.D.‹‹¢ÔèÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3÷4ª¬ÎÍ"	¾–/:Y9Æ­ •!ûã¾âÛ:;	ž<ú
+=Æ>,?Î@ A°
+‹ú‹É»ú
+Æ,Î °Á89ÛC/D.‹‹¢ÔèÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34¡­ÎÍ"	¸Ü.:Y9Æ­ ³š!ûãÃâ:;	–<ú
+=Æ>,?Î@ A°
+‹Í
+‹Éçú
+Æ,Î °Á89ÛC4D.‹‹¢ÀóÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¤4â²ÎÍ"	ŽÚ+^ 8]”› ùª!ûã	¸‹	
+‹Ø‹ÉÛú
+Æ,Î °B†Á89ÛCDD.‹Ž‹‹‹Ä ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¿4§ÂÎÍ"ì	¤¬)êÐ¼fRž 4²™7 ,>#@U s Í!_5MC5e1I$QX:-¸’0!Á Ÿ[PÕlw	 ŠZ uY 	 Z  sY 	*W.42X-3	·«*5T2 0 6S1	ÎYtZ	ÿYtZ	E‹*88`77	/©*68^ 75	£"'*)*HFPS	V‹"57"^l'	e*b::a9Æ­ ´¯!ûã×âë:;	—<ú
+=Æ>,?Î@ A°
+‹å
+‹Éîú
+Æ,Î °Á89ÛC2D/‹‹¢ˆŠÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¸4ŠÇÎÍ"	ìº,`8_Æ­ ¤­!ûãÕâÈ:;	œ<ú
+=Æ>,?Î@ A°
+‹À
+‹Éûú
+Æ,Î °Á89ÛC0D/‹‹¢­âÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ü4ìÅÎÍ"	ÄÞ-d:cÆ­ «!ûãÓâ¶:;	¡<ú
+=Æ>,?Î@ A°
+‹Í‹Éàú
+Æ,Î °Á89ÛC.D/‹‹¢ÔèÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3õ4ÃÃÎÍ"	ªò.:a9Ù« œÉ!ûãâµç:;	«<Ò=>,?Î@ A°
+‹³‹ÉÒ,Î °Á8•9½C.D.‹•ÖÊ½ ß!‹"‹#‹$%Œ&‹'ˆ(Â)*‹+‹,‹-.)/Œ01X2;3¿4•ºáÍ""	ì²"R¨    Æ.”4B
+ ¬W ûÉµ— ü…!ûãäµ‹	
+‹Ô‹ÉŒÇÎ °Á8—9ŠC/D.ÞŒ ‹ ½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3×4ÌÂçÍ"	Æ¸""†Ð…É° ƒ !ûãÉâ·:;	<ú
+=Æ>,?Î@ A°
+‹„•‹ÉŸú
+Æ,Î °Á89ÛC:D.‹‹¢ö˜Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‚4ˆ¸ÎÍ"	âÒ):d9Å’ ô’!ûã¼ä‹	
+‹÷‹ÉÙ+*Î ²Á89†‹‹‹‹˜ ê!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3”4·†ÎÍ"'	¦Ä'ZÌJ¦Ï·TkxOÖ\  ‘@‘¸»Æ­ ëŸ!ûãÈâ¯:;	<ú
+=Æ>,?Î@ A°
+‹ô	‹Éõú
+Æ,Î °Á89ÛC9D.‹‹¢ÔèÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ê4Û·ÎÍ"	ªÚ) ^5]ª› œ·!ûãß¸‹	
+‹Ø‹ÉÛú
+Æ,Î °B†Á89ÛC:D/‹Œ‹‹‹Ä ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3þ4®ÏÎÍ"‚	î¦+r>&0:2ê	0+P/"G
+Á ß.Ç:U:#	Š*a::b9	RQ"tb
+99	™…"td9 9	z*: :b9 9	‹*8:`79	<* ::d 99Æ­ “¡!ûãÊâÕ:;	Ž<ú
+=Æ>,?Î@ A°
+‹¢‹É•ú
+Æ,Î °Á89ÛC;D.‹‹¢ŒïÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ù4¯¹ÎÍ"	œØ):b9Æ­ Ü±!ûãÙâö:;	‰<ú
+=Æ>,?Î@ A°
+‹Î‹ÉÑ»
+Æ,Î °Á89ÛC4D/‹‹¢»Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¯4šÉÎÍ"	–þ+d:aÆ­ ™¢!ûãËâà:;	<ú
+=Æ>,?Î@ A°
+‹‹ÉÑ»
+Æ,Î °Á89ÛC<D.‹‹¢ØøÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3†4ºÎÍ"	Šî)0 3T1Æ­ ¢£!ûãÌâæ:;	Œ<ú
+=Æ>,?Î@ A°
+‹ù‹ÉÅ¼
+Æ,Î °Á89ÛC=D.‹‹¢ØøÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3†4»ÎÍ"	ºŽ*2 5T/Æ­ Ç¥!ûãÎâƒ:;	Š<ú
+=Æ>,?Î@ A°
+‹ª‹Éú
+Æ,Î °Á89ÛC?D.‹‹¢Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ö4ä½ÎÍ"	Âš+4W.1É° º¤!ûãÍâî:;	‹<ú
+=Æ>,?Î@ A°
+‹åæ‹É˜ú
+Æ,Î °Á89ÛC>D.‹‹¢ÀóÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ö4À¼ÎÍ"	¦è*2W03É° Ë°!ûãØâß:;	•<ú
+=Æ>,?Î@ A°
+‹ÍÌ‹Éâú
+Æ,Î °Á89ÛC3D/‹‹¢±øÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¸4ŠÈÎÍ"	ø‚,b:_Æ­ ¬®!ûãÖâå:;	š<ú
+=Æ>,?Î@ A°
+‹ô‹ÉÔú
+Æ,Î °Á89ÛC1D/‹‹¢·èÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3·4ÒÆÎÍ"	Æ¤-b :cÆ­ ã²!ûãÚâŠ:;	‡<ú
+=Æ>,?Î@ A°
+‹¬
+‹É©ú
+Æ,Î °Á89ÛC5D/‹‹¢‚‡Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3˜4¯ÊÎÍ"	–¸,b :cÆ­ ë³!ûãÛâ–:;	…<ú
+=Æ>,?Î@ A°
+‹¸‹É„ú
+ÆÎ °Á89ÛC6D/‹‹¢ñÇÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3˜4¯ËÎÍ"	¢Ž-b :cÉ° –¬!ûãÔâÀ:;	Ÿ<ú
+=Æ>,?Î@ A°
+‹ŠÅ‹ÉÕú
+Æ,Î °Á89ÛC/D/‹‹¢ª¦Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3õ4ÃÄÎÍ"	¢¸.:a9É° Œµ!ûãÝâ¦:;	<ú
+=Æ>,?Î@ A°
+‹±Û‹É‹ú
+Æ,Î °Á89ÛC8D/‹‹¢ÔèÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ü4ùÍÎÍ"	ü .d
+:c	É° ”¶!ûãÞâÂ:;	€<ú
+=Æ>,?Î@ A°
+‹éš‹Éúú
+Æ,Î °Á89ÛC9D/‹‹¢¼¡Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ü4ùÎÎÍ"	öÚ.d
+:a	Æ­ ü´!ûãÜâŸ:;	ƒ<ú
+=Æ>,?Î@ A°
+‹ÿ‹Éýú
+Æ,Î °Á89ÛC7D/‹‹¢ÔèÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¯4™ÌÎÍ"	 È-d:aÉ° Ï¦!ûãÏâŽ:;	ˆ<ú
+=Æ>,?Î@ A°
+‹Éö	‹É²½
+Æ,Î °Á89ÛC@D.‹‹¢÷¤Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ú4¿¾ÎÍ"	æ†, :Y  9Æ­ Ø§!ûãÐâ–:;	†<ú
+=Æ>,?Î@ A°
+‹ð‹É£ú
+ÆÎ °Á89ÛCAD.‹‹¢ÎóÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Û4©¿ÎÍ"	æÀ, :Y  9Æ­ æ¨!ûãÑâž:;	„<ú
+=Æ>,?Î@ A°
+‹µ‹É€ú
+Æ,Î °Á89ÛCBD.‹‹¢‚‡Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¸4ßÀÎÍ"	æ–- <Y 9Æ­ ò©!ûãÒâª:;	‚<ú
+=Æ>,?Î@ A°
+‹ò
+‹Éêú
+Æ,Î °Á89ÛCCD.‹‹¢õ¹Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¸4ßÁÎÍ"	ŒÐ-Z :Y·’ ö“!ûãáä‹	
+‹÷‹ÉÙ+*Î ²Á89†‹‹‹‹˜ ê!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ë4‘‡ÎÍ"	òŽ(2˜òî… 3Q»eË® à‚!ûã€	â:;	´<ú
+=&>,?Î@ A°
+‹…–‹Éäú
+&,Î °Á89†C1D.‹‹ðù÷˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ä4œöÍÍ"	ªè/"DØk(Eç É® È€!ûãþâƒ:;	Ð<ú
+=&>,?Î@ A°
+‹…Æ
+‹Éªú
+&,Î °Á89†C/D.‹‹ð”×˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3´4ÇôÍÍ"	Ì˜0Jøo*I‹Æ« Ó!ûãÿâˆ:;	Í<ú
+=&>,?Î@ A°
+‹§‹Éáú
+&,Î °Á89†C0D.‹‹ðèß˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ª4»õÍÍ"	¼€0Fèk(I÷É® ÿ„!ûã‚	â§:;	ª<ú
+=&>,?Î@ A°
+‹®¯‹Éú
+&,Î °Á89†C3D.‹‹ðöû˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3É4žøÍÍ"	ˆº/@¸m(?ÇË® ¬‰!ûã‡	âÝ:;	Ï<ú
+=&>,?Î@ A°
+‹Ì
+ê	‹É‰ú
+&,Î °Á89†C0D/‹‹ð‘ç˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¨4ØýÍÍ"	ÎÖ2"\þ%SKïÐ« äæ!ûãµ	â©:;	Á<ù
+=>,?Î@ A°
+‹×‹Éˆù
+,Î °Á8’9ˆC>D.‹‹±ö˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ç4‘ÊÕÍ"	„Ü4:ÕãF„Ð® ìç!ûã¶	â¯:;	Â<ù
+=>,?Î@ A°
+‹ó
+ß‹É·ù
+,Î °Á8’9ˆC?D.‹‹Àú˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ž4ŠËÕÍ"	†˜52`Öä
+¡Ï® €è!ûã·	âµ:;	Ã<ù
+=>,?Î@ A°
+‹Àí‹Éëù
+,Î °Á8’9ˆC@D.‹‹ü¾˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34…ÌÕÍ"	„°72¢* ×PÐ« Ýå!ûã´	â¤:;	À<ù
+=>,?Î@ A°
+‹Û‹ÉÞù
+,Î °Á8’9ˆC=D.‹‹ á˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ž4ËÉÕÍ"	ÄÎ4:Ä­v		&Í® ´Š!ûãˆ	âö:;	¶<ú
+=&>,?Î@ A°
+‹ª
+ß‹ÉŠú
+&,Î °Á89†C1D/‹‹ð¥Ò˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ä4òþÍÍ"	¸®2*.t6†W&[ýË® ¸‹!ûã‰	â„:;	³<ú
+=&>,?Î@ A°
+‹´ƒ‹ÉÀú
+&,Î °Á89†C2D/‹‹ðûù˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ç4ºÿÍÍ"	¬„2"jîy65…-sÍ« É¸!ûã‘	â :;	µ<½=&>,?Î@ A°
+‹—‹Éå½&,Î °Á8‘9‡C.D.‹‹ðÚ ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ê4¹©ÏÍ"	–ò32&V &<nÃX%Ë® Ò¹!ûã’	â®:;	·<½=&>,?Î@ A°
+‹ñÃ‹É¾½&,Î °Á8‘9‡C/D.‹‹ð®í˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3õ4ÐªÏÍ"	ò¤5"|´—h#1]{Ë® ÇŽ!ûãŒ	â£:;	¤<ú
+=&>,?Î@ A°
+‹šÓ
+‹Éø¼,Î °Á89†C0D0‹‹ðØ©˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ô4¡‚ÎÍ"	îØ0"RÞE %[áÊ® ²Œ!ûãŠ	â‹:;	©<ú
+=&>,?Î@ A°
+‹¶·‹Éîú
+&,Î °Á89†C.D0‹‹ð¶È˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3£4„€ÎÍ"	€°1fæ:gíË® Á!ûã‹	â’:;	¦<ú
+=&>,?Î@ A°
+‹›­
+‹É“ú
+&,Î °Á89†C/D0‹‹ðÃ¼˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ÿ4îÎÍ"	ø„1"\â=/eåÏ® Í!ûã	â®:;	¢<ú
+=&>,?Î@ A°
+‹è	ç‹Éçú
+&,Î °Á89†C1D0‹‹ðÊÁ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‡4±ƒÎÍ"	„¦02ô ?QÝV 	Ì¯ à!ûãŽ	âû:;	~<ú
+=Æ>,?Î@ A°
+‹‚‹É—ú
+Æ,Î °Á89†C2D0‹‹ðí‚˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3þ4÷„ÎÍ"	– 0"úy ó$Ð® ‘¾!ûã—	âä:;	¶<½=&>,?Î@ A°
+‹åØ
+‹Éì½&,Î °Á8‘9‡C.D/‹‹ðæë˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34Ú¯ÏÍ"	–€32@š“h1%'Y‚9Ë®  ¿!ûã˜	âþ:;	¸<½=&>,?Î@ A°
+‹œ¾‹ÉÅ½&,Î °Á8‘9‡C/D/‹‹ð»­˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3µ4Ô°ÏÍ"	Öš4" TB^ƒ\q¥Õ® „Ç!ûã 	âÁ:;	Ç<Ï=>,?Î@ A°
+‹Œ
+‹
+‹É‹Ï,Î °Á8‘9‡C7D/‹‹†±˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ù4à¸ÏÍ"	úÖ2BìÆ ßS?™>Ë® ¬À!ûã™	â†:;	º<½=&>,?Î@ A°
+‹ìÇ‹É½&,Î °Á8‘9‡C0D/‹‹ðÁÍ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ý4á±ÏÍ"	¸Ì5"8Rr<³~y¯Ò® äÅ!ûãž	â³:;	Ì<Ï=>,?Î@ A°
+‹°Ø‹É£Ï,Î °Á8‘9‡C5D/‹‹ðþÀ˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Þ4„¶ÏÍ"	Ôö4:1® X?!q;€ Î® ìÆ!ûãŸ	â¸:;	É<Ï=>,?Î@ A°
+‹ÆÓ‹ÉÛÏ,Î °Á8‘9‡C6D/‹‹ð¡„˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¹4æ·ÏÍ"	ÖÒ42
+
+ž7QA]Ð® é!ûã¸	âÈ:;	Å<ù
+=>,?Î@ A°
+‹³²‹Éù
+,Î °Á8’9ˆCAD.‹‹›ñ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3•4éÍÕÍ"	Úž82&
+‰ôu# ÇÏ® Ïä!ûã³	â:;	Ä<ù
+=>,?Î@ A°
+‹ö
+ä‹Éúù
+,Î °Á8’9ˆC<D.‹‹ðÒœ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Í4‡ÈÕÍ"	Ô’62^|ï¨/9+Ï® •ê!ûã¹	âÑ:;	Æ<ù
+=>,?Î@ A°
+‹˜
+ð	‹É†ù
+,Î °Á8’9ˆCBD.‹‹Ã§˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3æ4ïÎÕÍ"	‚æ82H4¯ðg-UÎ® µã!ûã²	â†:;	È<ù
+=>,?Î@ A°
+‹¬â‹É·ù
+,Î °Á8’9ˆC;D.‹‹ð®˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¥4ýÇÕÍ"	²Ž7*$22D©¦‘i		×® ¾î!ûã½	âØ:;	½<º
+=>,?Î@ A°
+‹ÈÎ
+‹ÉÔº
+,Î °Á8’9ˆCFD.‹‹½Ÿ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ö4¢ÒÕÍ"	‚¶:Jv$Vh.†:„:‘ -Ê® ë!ûãº	âØ:;	Ë<ù
+=>,?Î@ A°
+‹—
+–
+‹Éùù
+,Î °Á8’9ˆCCD.‹‹ð½¯˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;34½ÏÕÍ"	æ´9rT›Ö…9É® ­â!ûã±	â:;	Î<ù
+=>,?Î@ A°
+‹ë
+­‹Éàù
+,Î °Á8’9ˆC:D.‹‹ðÙ“˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ø4°ÆÕÍ"	ˆ„8Xvkž•mÊ® ¨ì!ûã»	âæ:;	Ï<ù
+=>,?Î@ A°
+‹­ä‹Éýù
+,Î °Á8’9ˆCDD.‹‹ðã¶˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ë4ÝÐÕÍ"	Øˆ:rT‰¼ƒ9Ô® Úð!ûã¿	â–:;	¿<º
+=>,?Î@ A°
+‹ö ‹Éºº
+,Î °Á8’9ˆCHD.‹‹ƒÕ˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3€4—ÔÕÍ"	†â<B ²! å !úq$ (&Ð® äñ!ûãÀ	â©:;	¼<º
+=>,?Î@ A°
+‹³«
+‹Éïº
+,Î °Á8’9ˆCID.‹‹ð­ù˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3”4üÕÕÍ"	’Þ<2Š¶;W  ±Í® Èù!ûãÏ	âè:;	Î<ù
+=>,?Î@ A°
+‹¶°
+‹É…ù
+,Î °Á8’9ˆCQD.‹‹ð¡–˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;34°ÝÕÍ"	Þ”>**ìo2I)ëÎ® ôó!ûãÂ	â¹:;	·<º
+=>,?Î@ A°
+‹ƒÕ
+‹É™º
+,Î °Á8’9ˆCKD.‹‹ðó¯˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3œ4Š×ÕÍ"	¶Ò<* Ä  µH Ç« éò!ûãÁ	â¯:;	º<º
+=>,?Î@ A°
+‹ë‹É±º
+,Î °Á8’9ˆCJD.‹‹ðÁ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3€4àÖÕÍ"	¨à< ¶ µÐ® Àø!ûãÎ	âà:;	Ã<ù
+=>,?Î@ A°
+‹þá‹ÉÖù
+,Î °Á8’9ˆCPD.‹‹ð³é˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¥4ˆÜÕÍ"	Þ”>:<8 &Ô
+5Í® ¤÷!ûãÍ	âÕ:;	À<ù
+=>,?Î@ A°
+‹’
+Ò
+‹É˜ù
+,Î °Á8’9ˆCOD.‹‹ð¤§˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‰4úÛÕÍ"	à–>*À!!!
+%ÓÍ® Úº!ûã“	âÄ:;	¹<½=&>,?Î@ A°
+‹‘·‹É…½&,Î °Á8‘9‡C0D.‹‹ð‹ÿ˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ó4ˆ«ÏÍ"	îØ6*z°
+hWu1CÎ® ™à!ûã¯	âë:;	Ù<ù
+=>,?Î@ A°
+‹‰Ä‹É ù
+,Î °Á8’9ˆC8D.‹‹ðŽ°˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Û4–ÄÕÍ"	ÜÚ92N<."iš			eIÈ® ¥á!ûã°	âú:;	Ó<ù
+=>,?Î@ A°
+‹Ñ
+„‹ÉÞ‘
+'$Î ³Á8’9ˆC9D.‹‹ðÑÉ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¯4…ÅÕÍ"	àú8|`iš}[Î® î»!ûã”	âË:;	¼<½=&>,?Î@ A°
+‹ùï‹É×½&,Î °Á8‘9‡C1D.‹‹ðÆ£˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3û4¬¬ÏÍ"	î’82PTO†M;{_Î± µí!ûã¼	âþ:;	Ö<ù
+=>,?Î@ A°
+‹º‘‹ÉÚù
+,Î °5†Á8’9ˆCED.‹‹ð­œ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ø4žÑÕÍ"	ÊÜ:"–n%2)ÏÑ® †ô!ûãÃ	â›:;	è<ù
+=>,?Î@ A°
+‹‡ÿ	‹É©ù
+,Î °Á8’9ˆCLD.‹‹ðâ›˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Þ4šØÕÍ"	šô;:"BÆ  Ã:'Æ« ö!ûãÌ	âÅ:;	½<ù
+=>,?Î@ A°
+‹…
+‹ÉÔù
+,Î °Á8’9ˆCND.‹‹ð¤˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3î4èÚÕÍ"	Ò–> Às ¿É® “õ!ûãË	â¾:;	¸<ù
+=>,?Î@ A°
+‹çË‹Éâù
+,Î °Á8’9ˆCMD.‹‹ðÍð˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ï4øÙÕÍ"	Ò–>€ ¾ Ð® ‚ß!ûã®	âä:;	Ü<ù
+=>,?Î@ A°
+‹ï‹É…ù
+,Î °5…Á8’9ˆC7D.‹‹·©˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ò4îÃÕÍ"	Ø¸:2¶T Žó	É« úÞ!ûã­	âß:;	ä<ù
+=>,?Î@ A°
+‹ö‹É¶ù
+,Î °Á8’9ˆC6D.‹‹ð‡ï˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ú4ôÂÕÍ"	š˜<"ô €ë YË® óÝ!ûã¬	âÉ:;	ê<ù
+=>,?Î@ A°
+‹ÚÙ‹Éòù
+,Î °Á8’9ˆC5D.‹‹ðûº˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ò4öÁÕÍ"	¢˜="ì €sw Æ« èÜ!ûãÊ	âá:;	í<ù
+=>,?Î@ A°
+‹Õ‹Éœù
+,Î °Á8’9ˆC4D.‹‹ð¬Õ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ò4ÏÀÕÍ"	š˜> Ày½Ï¯ ì‘!ûã	âƒ:;	<ú
+=Æ>,?Î@ A°
+‹Ð‹É¨ú
+Æ,Î °Á89†C3D0‹‹ðÅÓ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3½4¨…ÎÍ"	¦š0*‚™ù\ Ò® ”È!ûã¡	â×:;	Ê<Ï=>,?Î@ A°
+‹à‹ÉÞÏ,Î °5ƒÁ8‘9‡C8D/‹‹Ö»˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3œ4Ñ¹ÏÍ"	˜š2:"î+ëÅF@Ï® šÉ!ûã¢	âÝ:;	Í<Ï=>,?Î@ A°
+‹³‰‹É¨Ï,Î °Á8‘9‡C9D/‹‹Ë°˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ª4ÌºÏÍ"	˜š22š8 GŒ; #Í® ÚÄ!ûã	â­:;	Ñ<Ï=>,?Î@ A°
+‹ÔÅ‹É¨Ï,Î °Á8‘9‡C4D/‹‹ð´‰˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ó4ñµÏÍ"	¨ì4*6"@^ß 2­Í± ÐÃ!ûãœ	â—:;	Ô<Ï=>,?Î@ A°
+‹Ìž
+‹É£Ï,Î °5ƒÁ8‘9‡C3D/‹‹ðòõ˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ó4ï´ÏÍ"	‚¤6 œß  ›Ì® ¾Â!ûã›	âì:;	×<Ï=>,?Î@ A°
+‹ü
+¼‹ÉˆÏ,Î °Á8‘9‡C2D/‹‹ð¬Õ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3µ4´³ÏÍ"	‚À7"¾™EµË« £Ê!ûã£	âä:;	Ð<Ï=>,?Î@ A°
+‹§‹É…Ï,Î °Á8‘9‡C:D/‹‹àŠ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3…4›»ÏÍ"	êœ2*šù²'+Í® »Ë!ûã¤	âì:;	Ò<Ï=>,?Î@ A°
+‹È
+É
+‹ÉßÏ,Î °Á8‘9‡C;D/‹‹Ð’˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3÷4ú¼ÏÍ"	„ž2*€¿ Í® ÈÌ!ûã¥	âþ:;	Ó<Ï=>,?Î@ A°
+‹ç	æ	‹ÉÌÏ,Î °Á8‘9‡C<D/‹‹ðý ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ö4‡½ÏÍ"	€ž5* µ Q%Ê® ÐÍ!ûã¦	â:;	Õ<Ï=>,?Î@ A°
+‹”È‹ÉªÏ,Î °Á8‘9‡C=D/‹‹ðð«˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3™4‰¾ÏÍ"	Ê¬6¶œµ Ñ“ Ó¾!ûãöë‹	
+‹ƒ‹É„Ê%Î ¯Á8›9Ú‹“º‹º˜ “!‹"‹#‹$“%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;3Ë4ÕÈÝÍ"2	„ž2rÚ¼„À~¼|¶lžPx  › ‰› »™ êæ!ûã÷µ‹	
+‹é	ø‹ÉÜ+$Î ³Á8ž9¬C3D.‹‹Ý‹Ý½ ú	!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3þ4¾ÖâÍ"	 $Ê6*^\ï–ƒ¿º/Ð® ´Á!ûãš	âŒ:;	½<½=&>,?Î@ A°
+‹«¬‹Éß½&,Î °Á8‘9‡C1D/‹‹ð¿Ñ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3®4É²ÏÍ"	âÚ6:@" D¶995'GKÏ® ‚¼!ûã•	âÙ:;	¾<½=&>,?Î@ A°
+‹ÙØ‹É¸½&,Î °Á8‘9‡C2D.‹‹ðøü˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ê4ƒ­ÏÍ"	ú92f.$
+$¾µS-!Ì® ˆ½!ûã–	âÊ:;	Û<Ï=>,?Î@ A°
+‹æý
+‹ÉÃÏ,Î °Á8‘9‡C3D.‹‹ð•Ú˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3–4º®ÏÍ"	¨Î9">’  ¼éÊ® ÙÎ!ûã§	âð:;	Ø<Ï=>,?Î@ A°
+‹„ê‹É‘Ï,Î °Á8‘9‡C>D/‹‹ð¶Œ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ð4’¿ÏÍ"	þÊ7 ´µ  ³Ê® çÏ!ûã¨	âÌ:;	Ú<Ï=>,?Î@ A°
+‹Œí
+‹ÉºÏ,Î °Á8‘9‡C.D0‹‹ð¹©˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¾4ÜÀÏÍ"	þÔ9œ¯™Ì° ÿ!ûãÅ	â¹:;	å<Ï=>,?Î@ A°
+‹ûŸ‹É‹Î ±5÷Á8’9ˆC0D/‹‹ðýé˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6÷7¦3ý4ãÕÍ"	Ìü;°Ž­ Ê® £€!ûãÆ	âµ:;	Ý<Ï=>,?Î@ A°
+‹ùî‹É–Ï,Î °Á8’9ˆC1D/‹‹ðÑö˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ƒ4ÊäÕÍ"	Ìî:° Ž¯Æ« ¾Ø!ûã«	â¢:;	ì<Ï=>,?Î@ A°
+‹Ã
+‹É‘Ï,Î °Á8’9ˆC0D.‹‹ð¹í˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3æ4 ¼ÕÍ"	öš= €ç  Ê® ›Ö!ûã©	â:;	Þ<Ï=>,?Î@ A°
+‹–ù	‹É¬Ï,Î °Á8’9ˆC.D.‹‹ðÔ¢˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ú4åºÕÍ"	ŽŒ;êŽçÌ± ¤×!ûãª	â•:;	æ<Ï=>,?Î@ A°
+‹õ
+±
+‹ÉæÏ,Î °5„Á8’9ˆC/D.‹‹ðÏŒ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¦4Ò»ÕÍ"	Žš<è ~ç È® ÚÛ!ûãÉ	âÕ:;	®<ù
+=>,?Î@ A°
+‹î	Þ‹ÉÕù
+,Î °Á8’9ˆC3D.‹‹ðº«˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3­4®¿ÕÍ"	š˜>t¾q Æ« ÑÚ!ûãÈ	âÍ:;	«<ù
+=>,?Î@ A°
+‹¸‹ÉÓù
+,Î °Á8’9ˆC2D.‹‹ð®Ø˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Å4€¾ÕÍ"	€š>¾q ½É® ÉÙ!ûãÇ	âë:;	ï<Ï=>,?Î@ A°
+‹ß¡
+‹É¿Ï,Î °Á8’9ˆC1D.‹‹ð¤†˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Å4–½ÕÍ"	öš>Àu½Ê® ˆþ!ûãÄ	âÀ:;	ë<Ï=>,?Î@ A°
+‹€ˆ‹ÉûÏ,Î °Á8’9ˆC/D/‹‹ðêá˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34‚âÕÍ"	úŒ= ¯Ê® ý!ûãÓ	âó:;	î<Ï=>,?Î@ A°
+‹éè‹É¸Ï,Î °Á8’9ˆC.D/‹‹ðò¯˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ö4ÊáÕÍ"	Êš>°¾­ ×˜ ¯“!ûã‘œ‹	
+‹­‹ÉøÇÎ ¯Á8˜9×‹’²‹²½ ý!‹"‹#‹$’%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3Å4ÁÐîÍ"3	¢*â*À %l\"wÔù	Û‹
+J¼„.RCÀnÛ=SP‘B,±˜ ì˜!ûã®œ‹	
+‹Å‹ÉøÇÎ ¯Á8˜9×‹‹¥‹¥½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3Ù4ŽÖîÍ"	Š!Þ   Â˜ ¸”!ûã’œ‹	
+‹Å‹ÉøÇÎ ¯Á8˜9×‹Œç‹ç½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3–4ÂÑîÍ"	ä#ŸJ• el42O’T>ÝŸÁ› æ—!ûã­œ‹	
+‹­‹ÉøÇÎ ¯B 
+Á8˜9×‹•’‹’½ ý!‹"‹#‹$•%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3”4øÕîÍ"	Š!Þ:Üš6:"h$ü·		ïÈ› ²ö!ûã«œ‹	
+‹Ü‹ÉøÇÎ ¯5ÌÁ8˜9×‹£ù‹ù½ ý!‹"‹#‹$£%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3Ø4å²ËÍ"!	”ÊJð† ðÜ£·µ›½œ ãÂ!ûã²µ‹	
+‹«‹ÉµÅ»#·Á8œ9›C/D/‹‹Â‹Â½ ý!‹"‹#‹$’%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3ô4ÃößÍ"	òª*¸æÚZ'")$º˜ ¼÷!ûã¬œ‹	
+‹¦‹ÉøÇÎ ¯Á8˜9×‹˜¨‹¨½ ý!‹"‹#‹$—%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3²4²³ËÍ"	î Ô
+*¸	
+Ü—Ûé¹œ ŒÅ!ûãµµ‹	
+‹«‹ÉµÅ»#·Á8œ9›C2D/‹‹Õ‹Õ½ ý!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3Ò4¼ùßÍ"	¦$´îŒÒÉR¹œ ƒÄ!ûã´µ‹	
+‹«‹ÉµÅ»#·Á8œ9›C1D/‹‹õ‹õ½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3å4ïøßÍ"	¸"²î°¦ËRÈ© ßé!ûã·µŠ:;	 <Ò=>,?Î@ A°
+‹Ý‹É¿û	'ã¹Á8œ9›C/D.‹ŒõÈ„½ ”!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3½4ËêâÍ"	Ð'ø¨–—„¿ÏÖ¯ ËÀ!ûã°µ—:;	©<Ò=>,?Î@ A°
+‹Ô‹É™È+´-¦Á8œ9›C2D.‹‹ÆÛ½ ñ!‹"‹#‹$%&Œ'ˆ(Â)*‹+‹,‹-.)/Œ01X2;6‡7¦3Ì4ãôßÍ"	¬! 2Ôöß¶ÇF×j¹Ô® øë!ûã¹µÚ:;	¥<Ò=>,?Î@ A°
+‹²‹É¡·¸-§Á8œ9›C1D.‹ŒÝ†Î½ è!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6V7Ê3¹4¤ìâÍ"	†#‚2Jž¶º…¼Óõ*#*!Ñ© èê!ûã¸µ«:;	£<Ò=>,?Î@ A°
+‹£‹É†¶'Â ªÁ8œ9›C0D.‹‹½ ý!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ú4¿ëâÍ"	 &Â:ÀÐÅ¬µ¹I46¼˜ Ê‚!ûãšœ‹	
+‹¦‹ÉøÇÎ ¯Á8˜9×‹‘Í‹Í½ ý!‹"‹#‹$‘%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;6b7Ê3æ4ä½çÍ"	¦*Þ
+*ú•¤é´µ ½Ï¬ ’Æ!ûã¶µ¶:;	Ÿ<Ò=>,?Î@ A°
+‹¼‹É¢¬à¸Bü	Á8œ9›C3D/‹‹‘ÎÝ½ ö!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3í4ÐúßÍ"	”&¶2˜¾_T—di4ç`³• ¯¿!ûã¯µ‹	
+‹“‹É ì	Î ¯Á8œ9›C.D.‹‹ø‹ø½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Æ4÷óßÍ"	î(¶’à‡x§•¾’ ¥È!ûãôä‹	
+‹÷‹ÉÙ+*Î ²Á8œ9›‹‹‹‹‹½ ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3É4üßÍ" 	 -¼BM¼¡ô/*‘ß®Mb9Žk‚…ß© ƒá!ûã”µ×:;	“<º=&>*?Î@ A²
+‹â‹ÉŒ£Î ¯Á8€9òC/D.‹‘ˆÆà½ ˆ!‹"‹#‹$‘%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ë4˜­âÍ"*	ä8Šr 2¸ î°:¨!V+*0E4×ô›Ú« ­ý!ûã™µÐ:;	•<º=&>*?Î@ A²
+‹Î‹ÉØº&*Î ²Á8‚9‘C.D.‹‹Î‹Î½ €!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ø4ž±äÍ"#	–7ŽbØ0 Z "¥Zå.-*9	±/*9®“ ºü!ûãµ‹	
+‹ð‹É› ,Î °Á8ƒ9’‹‹¸‹¸½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3µ4“šäÍ"	ê8‚"`8Y 1Õ© ·þ!ûã¢µ«:;	’<º=&>*?Î@ A²
+‹²
+‹ÉÎê+é-¨Á8ƒ9’C.D.‹‹êú±½ ¼!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¦4ÇÑåÍ" 	Š9àZ¸f"&*fXjt+*Ë·Z7_¯• Áÿ!ûã£µ‹	
+‹²
+‹ÉÎê+é-¨Á8ƒ9’C/D.‹‹‹‹‹½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3³4ÈÒåÍ"	²<ð!"§É¤ §ø!ûãµ‰:;	<»=>*?Î@ A²
+‹Ò‹ÉŒ£Î ¯Á8˜9×‹‹žÜ£½ ™!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3é4‹òãÍ"	ä<™:šþ HÓC]nIÔ§ §½!ûãŒ¶¬:;	<»=>*?Î@ A²
+‹ó‹ÉŽÁÅ™
+ ¬Á8˜9×‹‹¶ š½ Õ!‹"‹#‹$Œ%&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3«4ðÅÝÍ"!	â=ŸR Àà ƒ“-%G ý™
+ß´ •ý!ûãŠ¶³:;	<¾=Å>*?Î@ A²
+‹®‚‹ÉÆ,Î °Á89ÖC.D.‹ŽÜó®½ ©!‹"‹#‹$Ž%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6W7Ê3á4ØðÍÍ"	 AŸJ èŸrqvAˆ;)+ß,ÞŸÅš °ˆ!ûã¤µ‹	
+‹â‹ÉŒ£Î ¯Á8…9”C.D/ŽŒô‹ô½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3‘4°ÆçÍ"	Þ<ÆJ"*²*,²· í¨"!Á˜ ÓÞ!ûã µ‹	
+‹È‹É×Ò,Î °Á8‹9©‹Œù‹ù½ ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3§4¯ªâÍ"	¦@ÖJz¬ ¢Ÿ= ‡O$Eºš ÖŠ!ûã¦µ‹	
+‹â‹ÉŒ£Î ¯Á8…9”C0D/ÖŒÑ‹Ñ½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3Ô4ÝÈçÍ"	ö;ú*µ))¯¶“ ¶û!ûã˜µ‹	
+‹Î‹ÉØº&*Î ²Á8‚9‘‹‹¼‹¼½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‹4ñ™äÍ"	ž9ì	:\ °/  I!´• Šâ!ûã•µ‹	
+‹â‹ÉŒ£Î ¯Á8€9òC.D/‹‹Ì‹Ì½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ñ4Ð®âÍ"	ì8Ž*‚×X8+*Cê— ÊÝ!ûãŸä‹	
+‹÷‹ÉÙ+*Î ²Á8‹9©‹‹‹‹½ ê!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6Y7Ê3Î4©âÍ"G	Ô9à	â¨<B~
+(&¦L*:ŠJ(0L¢ z›/+Q_G™I}#;!Y¯ [³™ „›!ûã¨µ‹	
+‹ç‹É«¾Å*Î ²Á8†9•‹‹ò‹ò½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/01X2;6}7Ê3ß4ÀÌñÍ"	Þ<Ð$‰%¸š ¸‰!ûã¥µ‹	
+‹â‹ÉŒ£Î ¯Á8…9”C/D/€‹‹½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3¥4™ÇçÍ"	®>ø"Œ±Õ® Ùù!ûã¡¢Í:;	<¾=Å>*?Î@ A²
+‹ê‹Éœ¾Å*Î ²Á8¤9®‹‹‹‹‹½ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê34­õãÍ"	ü:ì	B¨´Ë&‡	'A}Æœ ïš!ûã§µ‹	
+‹Þ‹É×Ò,Î °Á8†9•C.D.‹Œ¾‹¾½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/01X2;6\7Ê3¶4óËñÍ"	ª>ªJ¬K¡'/‰I)9K¥Š#¾œ áÓ!ûãµ‹	
+‹Ý‹É×Ò,Î °Á8‹9©C5D2‹Œ¼‹¼½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3¿4ížâÍ"	€@”*  †Ÿ‚I:ÃÍ« ¿ä!ûã–µ§:;	—<º=&>*?Î@ A²
+‹É‹ÉÃÅ,Î °Á89C.D.‹‹ÏÊ‘½ ü!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3â4áÒâÍ"	È1Â2T“ ü† \ 4Ë« Çå!ûã—µí:;	–<º=&>*?Î@ A²
+‹Î‹ÉØº&*Î ²Á89C/D.‹‹ïÇ…½ ˆ!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ý4ßÓâÍ"	°3ˆ*Ø;h-ü@ûßŸ ¨!ûãóµ‹	
+‹Úæ‹É×Ò,Î °Á8„9“C/D.‹‹¬‹¬½ ý!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3ú4´äæÍ"4	æ9¦’$<~JHšR`3D¶>Œ³ÝË±+M]eO:
+.)æ-âª ‰Í!ûãöµç:;	™<º=&>*?Î@ A²
+‹ñ‹ÉûÞÍ-¥BÉÁ8‹9©C/D.‹“˜îÐ½ Ê!‹"‹#‹$“%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3û4ç•âÍ",	Æ1Âr¢>J¦ö"$Ô… Åû “?ß° “€!ûãòµ²:;	›<º=&>*?Î@ A²
+‹ü‹É×Ò,Î °Á8„9“C.D.‹‹µ±£½ ¤
+!‹"‹#‹$%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3’4öãæÍ"#	¬;¤Z,0œ	ÎZ+J×²G3‹=µ¾’ Üß!ûãðµ‹	
+‹ñ‹ÉûÞÍ-¥BÉÁ8‹9©‹Œ¥‹¥½ ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3à4€«âÍ" 	€@”Z  Ž%.#
+% -E9*w©Â§ ôà!ûãñÄ:;	ž<¾=Å>*?Î@ A²
+‹÷‹ÉÙ+*Î ²Á8‹9©‹‹”ÚÐª Ü!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34Î¬âÍ"	Ð=‚"BT_JQ;$#Ô­ ›Ù!ûãìµÌ:;	<¾=Å>*?Î@ A²
+‹¡‹ÉáþÅ*Î ²Á8‹9©C2D3‹‹™î½ á!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‹4¶¤âÍ"	€?¾J:F. žû )AS>/Õ« Î!ûãçµ˜:;	¡<¾=Å>*?Î@ A²
+‹ñ‹ÉûÞÍ-¥BÉÁ8‹9©C0D.‹‹øòµ½ ‚
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3³4ê–âÍ"	¶7®R†  °D"H¯ 9w º• ÁÜ!ûãïµ‹	
+‹ñ‹ÉûÞÅÍ-¥BÉÁ8‹9©‹Œ¥‹¥½ ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3 4ô¨âÍ"	Ü8¸:Ì–<D¯  ÓÇ« ‚×!ûãêµ»:;	§<¾=Å>*?Î@ A²
+‹ñ‹ÉûÞÍ-¥BÉÁ8‹9©C0D3‹ŒšÕ½ ‚
+!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ð4ç¢âÍ"	˜?¾ª›§â± ‚Ì!ûãõµÇ:;	¢<¾=Å>*?Î@ A²
+‹…‹É‹ü ®5ûBÒÁ8‹9©C.D.‹—›Û¾½ ¨!‹"‹#‹$—%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6û7¦3ñ4Ÿ”âÍ"%	à/”Z” üÆx  :°¾%T“		“‹Ó« ‡Ø!ûãëµî:;	¦<¾=Å>*?Î@ A²
+‹Â‹É‹Î ±Á8‹9©C1D3‹Œ¹Î½ ü!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6ö7¦3·4¼£âÍ"	Î<üJfLx44,4r¤™ å#c³— „†!ûãåµ‹	
+‹Ô‹ÉŒÇÎ ¯Á8—9ŠC0D.•‹ò‹ò½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3«4™ÃçÍ"	Ì º"°È¯·— ‡!ûãæµ‹	
+‹Ô‹ÉŒÇÎ ¯Á8—9ŠC1D.ó‹÷‹÷½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3æ4›ÄçÍ"	„#¼""’®Ÿ
+ÇÏ— ‰è!ûãùä‹	
+‹÷‹ÉÙ+*Î ²Á8ž9¬‹‹‹‹‹½ ê!‹"‹#‹$“%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6Y7Ê3¤4¶ØâÍ",	‚ì+j†¤|< ˆ•¤è$æ0â¹0Ù»×« ô„!ûããµ±:;	±<Ò=>,?Î@ A°
+‹Ô‹ÉŒÇÎ ¯Á8—9ŠC.D.¥Î‹Î½ ý!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ý4ÕÁçÍ" 	š$ú$J”kÕá÷#1A†°À” ò!ûãÐµ‹	
+‹Õ‹Éü÷
+±-©BÓÁ8‡9Ç‹Œ·‹·½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ï4½ùâÍ" 	À*¦+BÆºÂü	 6±ã»Á©³‘ Þ”!ûãúã‹	
+‹ÿ‹ÉšÖÎ ²Á8˜9×‹‹š‹š˜ ˜!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3„4¾ß×Í"	Ü*¤,*ìÌ²Ï› Ñ« º!ûãû¶–:;	»<Ò=>,?Î@ A°
+‹å‹ÉïÅü «Á8Ÿ9ÐC.D.«Ž—€…¾ ¡!‹"‹#‹$Ž%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ž4ÏÿèÍ"	œ Ö-2–€
+È
+ˆŠ2çÓ¯ ´Ž!ûãüµÐ:;	¿<Ò=>,?Î@ A°
+‹÷‹Éð+*Î ²Á8Ÿ9ÐC/D.Öì°ó½ ®!‹"‹#‹$%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6[7Ê3ø4‡€éÍ"	Ô#°32 ÎDˆ‡`/á#å·™ õç!ûãø¶‹	
+‹é	ø‹ÉÜ+$Î ³Á8ž9¬C4D.‹‹Ý‹Ý¾ ú	!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ï4Þ×âÍ"	Ò$„8"Z\­œ}»Ô­ —‹!ûãú¶£:;	é<Ò=>,?Î@ A°
+‹é	ø‹ÉÜ+$Î ³Á8ž9¬C5D.‹‹Î™ú½ ú	!‹"‹#‹$%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¥4ÎçÍ"	Ž%º9:F²JªtŽùOwk{µ¼“ üã!ûãå	†‹	
+‹ƒ‹É„Ê%Î ¯Á8›9Ú‹¡¿‹¿˜ ¤!‹"‹#‹$¡%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;3Ë4­øÀÍ"	úœ>Bžú´ bÜF ÷ o UÑ± Øî!ûãù¶ÿ:;	¯<¾=Å>*?Î@ A²
+‹é‹ÉªµÅü ­Á8‡9ÇC0D.‹Žùâ†¾ ú	!‹"‹#‹$Ž%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6]7 34õõâÍ"	ž0®""Ô¾é	ŒƒË­ Íí!ûãøµ—:;	¬<¾=Å>*?Î@ A²
+‹Õ‹Éü÷
+±-©BÓÁ8‡9ÇC/D.‹Ž¯Æª½ ñ!‹"‹#‹$Ž%&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ä4šôâÍ"	ò4²""Ô¢Ó³“ äï!ûãû¢‹	
+‹Ï‹É¦ª+,Î °Á8‡9Ç‹Œ‹‹‹½ ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ñ4ÛöâÍ"	ð;¼""ü˜ÑÞ§è± ÚŒ!ûãýµå:;	­<¾=Å>*?Î@ A²
+‹Ï‹ÉÆ,Î °Á8‰9£
+C.D/ß¢õÒ½ ˆ!‹"‹#‹$%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6W7Ê3ô4ÐõèÍ"+	€@¾"j  ¸ŸX­bI\ou?q7±«¨ÒÝ—æ­ °ì!ûã÷µƒ:;	²<¾=Å>*?Î@ A²
+‹Õ‹Éü÷
+±-©BÀÁ8‡9ÇC.D.‹ššÓã½ ¨!‹"‹#‹$š%&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ÿ4ˆóâÍ"-	„.æ%rê
+Ô&ê"V@rO æJÈû	¹ÁÅÿ Ï® ýÖ!ûãéµÙ:;	ª<¾=Å>*?Î@ A²
+‹Æ‹ÉÐ
++*Î ³5ãÁ8‹9©C/D3‹Œî‹î½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3‚4È¡âÍ"	ú;æ*œ ÈÓ ÉÄ’ êð!ûãüä‹	
+‹÷‹ÉÙ+*Î ²Á8‡9Ç‹Œ‹‹‹ª ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ž4ç÷âÍ"&	Ê;ª)j|ŽlP)R`ê Žw  5ÇIåÞ­ ¨’!ûãÿÌ‹:;	°<¾=Å>*?Î@ A²
+‹Ë‹É²è+´ŒB°Á8Š9‡C/D.Àîú©Œ Ç
+!‹"‹#‹$%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ý4—»îÍ"%	€>²+j4n ^`8j@6  Òƒ ½ï[Õ­ ž‘!ûãþÌ­:;	®<¾=Å>*?Î@ A²
+‹Ë‹É²è+´ŒBãÁ8Š9‡C.D.²‘ðõ®Œ Ç
+!‹"‹#‹$‘%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Œ4ŠºîÍ"	 AÒ(J Ì5 i?_7]m 3p±U»› ‚»!ûãð¸‹	
+‹¤‹ÉÄ²ÅÎ ³B’Á8ˆ9Ê‹‹‹‹‹Ÿ ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6V7 3£4´øÛÍ"	Â=ì/*¾â ¿×‘ ÂË!ûãòœ‹	
+‹ÿ‹ÉšÖÎ ²Á8›9Ú‹Ÿé‹éÜ
+ “!‹"‹#‹$ž%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;3â4Ñ¼áÍ":	Ä*Ò/¢Ðn¨HÈ4^j)J	’9%:D*,4fšû÷ÍÍØ” …ñ!ûãÏµ‹	
+‹Õ‹Éü÷
+±-©BÓÁ8‡9Ç‹ï‹ï½ ý!‹"‹#‹$%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3õ4ÑøâÍ"8	À*Ü+Šª¼Âä² x H ŽãÝ§mË±ë Á› Š¼!ûãñ¸‹	
+‹¤‹ÉÄ²ÅÎ ³B’Á8ˆ9Ê‹‹‹‹‹˜ ê!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6V7 3©4ÿùÛÍ"	ª7ò0:Þä¸¯i‰!ò› ¶ã!ûãÎ¸‹	
+‹¤‹ÉÄ²ÅÎ ³B¦Á8£9¥‹‹‹‹‹Ÿ ô!‹"‹#‹$‘%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6V7 3°4›²âÍ"K	¨7º1jŠ"j°l@9PG4‰2#}I
+i*3]	„
+‘r ò' a Mc MS;À á¾‘ ¥Ê!ûãÍã‹	
+‹ÿ‹ÉšÖÎ ²Á8›9Ú‹Œï‹ï˜ ˜!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Í4‰»áÍ"!	°;ø4Z,HŽò qo¡ ?‘~$Í­ âº!ûãïâ:;	d<ñ	=&>*?Î@ A²
+‹ì
+“
+‹É—ñ	&*Î ²Á8ˆ9ÊCKD0‹‹¢¸ê˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ý4‡öÛÍ"	¤<Š5*N>HÌK ñÉ­ ¶!ûãÒâè:;	i<ñ	=&>*?Î@ A²
+‹õÌ‹É½ñ	&*Î ²Á8ˆ9ÊC0D.‹‹¢Ï¡˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ë4¶ÇÛÍ"	€>Æ3"NºY Æª ®œ!ûãÑâ’:;	e<ñ	=&>*?Î@ A²
+‹î
+‹É¨ñ	&*Î ²Á8ˆ9ÊC/D.‹‹¢Ö•˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3á4•ÆÛÍ"	¬=®3"TÐ;E9È­ µ¯!ûãäâê:;	k<Ä=>*?Î@ A²
+‹ê
+æ
+‹ÉÊÄ*Î ²Á8ˆ9ÊC;D0‹‹¢ÌŠ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ë4“æÛÍ"	Æ=²7ºq ¹È­ Òž!ûãÓâú:;	m<ñ	=&>*?Î@ A²
+‹ô
+—‹Ééñ	&*Î ²Á8ˆ9ÊC1D.‹‹¢Ì¬˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ù4ðÈÛÍ"	²?Þ3¼c¹É­ º°!ûãåâ€:;	o<Ä=>*?Î@ A²
+‹Å«‹ÉõÄ*Î ²Á8ˆ9ÊC<D0‹‹¢ÏŒ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¤4±çÛÍ"	Æ=²7"T ºoÍ­ Õ¹!ûãîâÜ:;	h<ñ	=&>*?Î@ A²
+‹Ü¥
+‹É§ñ	&*Î ²Á8ˆ9ÊCJD0‹‹¢¦…˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3³4çõÛÍ"	º=æ52, ÈS Ê­ Ë±!ûãæâ‘:;	s<Ä=>*?Î@ A²
+‹ë¾
+‹É˜Ä*Î ²Á8ˆ9ÊC=D0‹‹¢¥Ä˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3£4èÛÍ"	þ>´7"*¸q ¹Ê­ ®·!ûãìâå:;	p<ñ	=&>*?Î@ A²
+‹¹Í‹É÷ñ	&*Î ²Á8ˆ9ÊCHD0‹‹¢ü¡˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¼4ŸóÛÍ"	â?î5"È7 )ÅÇ­ Ê¸!ûãíâà:;	l<ñ	=&>*?Î@ A²
+‹‡à
+‹ÉÐñ	&*Î ²Á8ˆ9ÊCID0‹‹¢óÀ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ù4˜ôÛÍ"	œ>ì5dÆc Ê­ Ù²!ûãçâ˜:;	w<Ä=>*?Î@ A²
+‹¨Â‹ÉÃÄ*Î ²Á8ˆ9ÊC>D0‹‹¢‚…˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Í4’éÛÍ"	˜@¶7"º Y·×° ‰«!ûãàâ»:;	_<Ä=>*?Î@ A²
+‹óí‹É¨Ä*Î ²5úÁ8ˆ9ÊC7D0‹‹¢±å˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3²4ïâÛÍ"	Â9°7JR ¹	)C&9:Ô­ ‚ª!ûãßâ±:;	^<Ä=>*?Î@ A²
+‹¨Þ
+‹É¢Ä*Î ²Á8ˆ9ÊC6D0‹‹¢†×˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Î4éáÛÍ"	²8‚9Jº
+$a”%C3eÉ‘ ¦›!ûãÌã‹	
+‹ÿ‹ÉšÖÎ ²Á8›9Ú‹Ð‹Ð˜ ˜!‹"‹#‹$%‹&‹'‰(Â)*‹+‹,‹-.)/‹01X2;3Í4üÅÛÍ",	€9œ:‚&D,Œr rp rp fr (D( öŸÏ­ ô©!ûãÞâª:;	`<Ä=>*?Î@ A²
+‹ À‹ÉÛÄ*Î ²Á8ˆ9ÊC5D0‹‹¢ÊÞ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3®4áàÛÍ"	ä:Ê92 ¨‹+b“ Î­ ’¬!ûãáâÌ:;	a<Ä=>*?Î@ A²
+‹ý	þ	‹ÉåÄ*Î ²Á8ˆ9ÊC8D0‹‹¢Ø˜˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3„4ÛãÛÍ"	ò:®72²)QŸÌ­ ß¨!ûãÝâž:;	b<Ä=>*?Î@ A²
+‹Õ£‹ÉŽÄ*Î ²Á8ˆ9ÊC4D0‹‹¢ö½˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ÿ4ßÛÍ"	Ø;º9*¸q  §Ë­ ¦­!ûãââØ:;	c<Ä=>*?Î@ A²
+‹ÁŽ‹É“Ä*Î ²Á8ˆ9ÊC9D0‹‹¢ý˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¬4ÌäÛÍ"	ò:®7*pºK Ç­ °®!ûããââ:;	g<Ä=>*?Î@ A²
+‹øÇ‹É¶Ä*Î ²Á8ˆ9ÊC:D0‹‹¢—ÿ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3½4×åÛÍ"	â;°7rºqÇ­ Ò§!ûãÜâ:;	f<Ä=>*?Î@ A²
+‹úÖ‹É¯Ä*Î ²Á8ˆ9ÊC3D0‹‹¢¡þ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3É4íÞÛÍ"	Ø;º9p ¸qÈ­ É¦!ûãÛâ†:;	j<Ä=>*?Î@ A²
+‹»¾‹ÉÄÄ*Î ²Á8ˆ9ÊC2D0‹‹¢ð³˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3É4íÝÛÍ"	º=¼9¸o  ·Ç­ ¥¤!ûãÙâì:;	r<Ä=>*?Î@ A²
+‹þý‹É”Ä*Î ²Á8ˆ9ÊC0D0‹‹¢Žô˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¡4„ÛÛÍ"	¬>¼9p¸o Åª Á¥!ûãÚâÿ:;	n<Ä=>*?Î@ A²
+‹Ä
+‹ÉïÄ*Î ²Á8ˆ9ÊC1D0‹‹¢ñ¼˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Í4ÎÜÛÍ"	¬>¼9ºq·Ý± ½ñ!ûãÅâ×:;	æ<Ÿ=>,?Î@ A°
+‹‰Ó‹ÉãŸ,Î °5Á8Ž9ø
+C@D/‹‹¡”ö˜ ·
+!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ó4…ÒÉÍ" 	˜Š>RxöDŒ
+
+å ß# saŠIT-Ç® Åò!ûãÆâä:;	ç<Ÿ=>,?Î@ A°
+‹×«‹ÉÿŸ,Î °Á8Ž9ø
+CAD/‹‹¡—Ô˜ ·
+!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¢4¸ÓÉÍ"	‹ü@à$ß Ð« §ï!ûãÃâÆ:;	à<Ÿ=>,?Î@ A°
+‹‹É±Ÿ,Î °Á8Ž9ø
+C>D/‹‹Ñ©ø˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3÷4ÐÐÉÍ"	Æè<:–˜2g.3k—½b5Ç® Èó!ûãÊâ€:;	ß<Ÿ=>,?Î@ A°
+‹¿‹É©Ÿ,Î °Á8Ž9ø
+C9D0‹‹ðûŸ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3º4Î‚ãÍ"	Žü@
+$] 8×® ›î!ûãÂâµ:;	Þ<Ÿ=>,?Î@ A°
+‹¥š
+‹ÉðŸ,Î °Á8Ž9ø
+C=D/‹‹Ñ‹Ù˜ ·
+!‹"‹#‹$Œ%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ˆ4óÏÉÍ"	Ôš<B¢’Â ªE!!
+1•—Ì® Ïô!ûãÈâ“:;	Ý<Ÿ=>,?Î@ A°
+‹©
+ÿ‹ÉËŸ,Î °Á8Ž9ø
+C8D0‹‹ð„Ã˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3–4¦ÞÉÍ"	êè@*z(· #	±š Îô!ûãËâ‹	
+‹¿‹É©Ÿ,Î °Á8Ž9ø
+C9D0‹‹¼‹¼˜ ·
+!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3”4ªƒãÍ"	Žü@$ Ï± “í!ûãÁâ :;	Ü<Ÿ=>,?Î@ A°
+‹ˆ
+‡
+‹ÉŸŸ,Î °5€Á8Ž9ø
+C<D/‹‹ðûþ˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Œ4¸ÎÉÍ"	øî>*ü@R!Bo#MÄ« Çó!ûãÇâ«:;	ñ<¥=>,?Î@ A°
+‹‹Éç¥,Î °Á8Ž9ø
+C7D0‹‹ðó÷˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ý4›ÝÉÍ"	äø@ 
+6g Ò® Ûè!ûã¼â×:;	ç<¿=>,?Î@ A°
+‹œ
+Ó‹Éî¿,Î °Á8Ž9ø
+C7D/‹‹ð«›˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ä4ŸÉÉÍ"	¼´?:‚4¡ O ?72g%Ð® Çç!ûã»âº:;	Û<Ÿ=>,?Î@ A°
+‹Ž
+Á‹ÉŸ,Î °Á8Ž9ø
+C6D/‹‹ðù³˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3À4†ÈÉÍ"	¾
+è?2nB]\Ñ ¢ŸÆ® ³æ!ûãºâ°:;	Ú<Ÿ=>,?Î@ A°
+‹½Á‹É¾Ÿ,Î °Á8Ž9ø
+C5D/‹‹ð´Ä˜ ·
+!‹"‹#‹$‹%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3§4ÆÇÉÍ"	´Ä@L\© Å® òü!ûãÒ	â—:;	Ö<ù
+=>,?Î@ A°
+‹²
+‹Éèù
+,Î °Á8’9ˆCTD.‹‹ýæ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3±4óàÕÍ"	üÌ@`Ta Ì« Ýû!ûãÑ	â:;	Õ<ù
+=>,?Î@ A°
+‹æ‹ÉŒù
+,Î °Á8’9ˆCSD.‹‹¿ù˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3œ4ûßÕÍ"	ü’?*€n¬”	Á _SÓ® Ñú!ûãÐ	âö:;	Ô<ù
+=>,?Î@ A°
+‹Ê
+î‹ÉÄù
+,Î °Á8’9ˆCRD.‹‹¸œ˜ ·
+!‹"‹#‹$Œ%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ø4êÞÕÍ"	þ’>:æ*ìJC"/(«“mÂ« æ!ûãÔ	â:;	Ä<ù
+=>,?Î@ A°
+‹„‹É•ù
+,Î °Á8“9×C/D.‹‹¢‚¼Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ü4‘ëÕÍ"	ÌŒA5 Ê± ÿƒ!ûãÖ	â¡:;	¾<ù
+=>,?Î@ A°
+‹¤±‹É‡ù
+,Î ¯BŸ
+Á8“9×C1D.‹‹¢‚¼Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ß4¹íÕÍ"	ÜÐ@P; =Ä« ÷‚!ûãÕ	â›:;	Á<ù
+=>,?Î@ A°
+‹§‹ÉÌù
+,Î °Á8“9×C0D.‹‹¢Ä˜Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3û4£ìÕÍ"	¤â@>; -Ç® ‡…!ûãØ	âÅ:;	¹<ù
+=>,?Î@ A°
+‹áâ‹ÉŠù
+,Î °Á8“9×C3D.‹‹¢÷ÅÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ð4èïÕÍ"	ŒÎ@ R9  QÇ® ‚„!ûã×	âµ:;	»<ù
+=>,?Î@ A°
+‹ò	Ï‹ÉÂù
+,Î °Á8“9×C2D.‹‹¢÷ÅÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3š4þîÕÍ"	ÒÎ@ R9  QÄ« –†!ûãÙ	âÍ:;	µ<ù
+=>,?Î@ A°
+‹‹Éêù
+,Î °Á8“9×C4D.‹‹¢¿òÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ñ4¾ðÕÍ"	¨Î@: P9 Ä«  ‡!ûãÚ	âÚ:;	±<ù
+=>,?Î@ A°
+‹Ú‹ÉÒù
+,Î °Á8“9×C5D.‹‹¢ÎžÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3û4íñÕÍ"	œÐ@ P9  OÄ« ¥ˆ!ûãÛ	âå:;	°<ù
+=>,?Î@ A°
+‹Ô
+‹É³ù
+,Î °Á8“9×C6D.‹‹¢»¬Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3È4ÜòÕÍ"	ôÐ@ P9  OÇ® ­‰!ûãÜ	âÿ:;	¯<ù
+=>,?Î@ A°
+‹á
+â
+‹É”ù
+,Î °Á8“9×C7D.‹‹¢»¬Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3È4ÜóÕÍ"	®Ð@ P9  OÇ® ÉŠ!ûãÝ	â‡:;	­<ù
+=>,?Î@ A°
+‹ï	Ÿ‹ÉËù
+,Î °Á8“9×C8D.‹‹¢°äÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3È4ÜôÕÍ"	„Ð@ P9  Oôš âŽ!ûãá	¸‹	
+‹ë‹Éê¹
+,Î °BŠÁ8“9×CUD.‹‹‹‹‹Ä ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Â4Å’ÖÍ"N	Ú A’  M99  P  Os  P  O9 9 R  Qs  R# O75.' -s ðgbø r%  Ms Ç® Ô‹!ûãÞ	â:;	¬<ù
+=>,?Î@ A°
+‹Ãõ‹É†ù
+,Î °Á8“9×C9D.‹‹¢°äÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3È4ÜõÕÍ"	„Ð@: N9 Ç® è!ûãà	â®:;	£<ù
+=>,?Î@ A°
+‹ìû
+‹É‰ù
+,Î °Á8“9×C;D.‹‹¢‚¼Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3À4Ê÷ÕÍ"	ÎÒ@ N9  MÇ® áŒ!ûãß	â˜:;	¨<ù
+=>,?Î@ A°
+‹ ¡‹ÉÁù
+,Î °Á8“9×C:D.‹‹¢‚¼Ä ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;34³öÕÍ"	”Ò@ N9  MÇ® é!ûãâ	âÆ:;	ò<Ï=>,?Î@ A°
+‹
+Å
+‹ÉðÏ,Î °Á8“9×C.D/‹‹¢ÂôÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3È4Ù“ÖÍ"	ìÖ@b :a Ä« €!ûãã	âÌ:;	ó<Ï=>,?Î@ A°
+‹—‹ÉˆÏ,Î °Á8“9×C/D/‹‹¢ŒÆÄ ¿!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3º4‰”ÖÍ"	Î’A a  ¼š Á‘!ûãä	¸‹	
+‹ë‹Éê¹
+,Î °BŠÁ8“9×C6D/‹‹‹‹‹Ä ô!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3£4•›ÖÍ"	ì A:#  q°p'  GaÊ¨ ßâ!ûãôâé:;	ðEÇ<>?Î@ A²
+‹Þ‹Éš¤Î ²5ŠÁ8›9Ú‹‘Íåþ˜ ·
+!‹"‹#‹$‘%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3“4©öÀÍ"	‚4°>*üÊ  û  ŸÊ¨ Òá!ûãóâÓ:;	ôEÇ<>?Î@ A²
+‹ÿ‹Éš¤Î ²5øÁ8›9Ú‹˜ÎŽ˜ ·
+!‹"‹#‹$˜%Œ&Œ'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ï4öõÀÍ"	Š,¨>*øÐ  Í GŸ¸œ Ÿþ!ûã‹µ‹	
+‹®‹ÉÆ,Î °Á89ÖC/D.‹ŒØ‹Ø½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6W7Ê3„4éñÍÍ"	ì?ŸÝ +  ¿Ë¬ —Ï!ûãµñ:;	Ž<¾=Å>*?Î@ A²
+‹À‹ÉÞÐ'%Î ¯Á8‹9©C.D2‹‹Ó¡¹½ •
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3è4ý—âÍ"	”Aþ* ôy«®— °Ð!ûãŽµ‹	
+‹ä‹Éì	Å%Î ¯Á8‹9©C/D2‹‹ü‹ü½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3—4œ˜âÍ"	 Aö Í¬ æÔ!ûãžµÂ:;	<¾=Å>*?Î@ A²
+‹‹É“¢,Î °Á8‹9©C6D2‹Œ¤‹¤½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/Œ01X2;3Õ4ÔŸâÍ"	€@¢*  œŸ ?›½œ ÝÒ!ûãœµ‹	
+‹Ý‹É×Ò,Î °Á8‹9©C4D2‹Œœ‹œ½ ý!‹"‹#‹$Œ%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3ƒ4¹âÍ"	 Aœ2 ôŸ A /J9Í¬ ¦Ú!ûãíµ°:;	š<¾=Å>*?Î@ A²
+‹®
+‹ÉÄÑ*Î ²Á8‹9©C3D3‹ŽËý“½ Ê!‹"‹#‹$’%&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3»4€¥âÍ"	 Aª2 Öq  & $	&-³œ «Û!ûãîµ‹	
+‹þ‹É×Ò,Î °Á8‹9©C4D3‹‹…‹…½ ý!‹"‹#‹$‹%‹&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6\7Ê3ì4Ó¦âÍ"	 A¤  Ï¯ ×Ñ!ûã›µã:;	‘<¾=Å>*?Î@ A²
+‹»‹Éðõ+© ¶Á8‹9©C3D2‹“ŸÅù½ ¨
+!‹"‹#‹$“%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;6V7Ê3«4ÆœâÍ"	À?¾	*@   ÖŸE ã® ôÕ!ûãèµ‹:;	œ<¾=Å>*?Î@ A²
+‹€‹É¼½ýý" BÙÁ8‹9©C.D3‹–‹»ª½ ¨!‹"‹#‹$–%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ö4Â âÍ")	’>Ör *î  ²Ÿi  Ç©£3q3+w3eKR<É­ ßŸ!ûãÔâˆ:;	q<ñ	=&>*?Î@ A²
+‹þ
+ÿ
+‹ÉŽñ	&*Î ²Á8ˆ9ÊC2D.‹‹¢¬»˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ù4ãÉÛÍ"	²?Þ3"N ºc Äª å !ûãÕâŽ:;	u<ñ	=&>*?Î@ A²
+‹Ô‹É¼ñ	&*Î ²Á8ˆ9ÊC3D.‹‹¢§¶˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ù4ãÊÛÍ"	–@à3bºaÊ­ ¡µ!ûãêâû:;	x<ñ	=&>*?Î@ A²
+‹€
+´‹ÉÈñ	&*Î ²Á8ˆ9ÊCFD0‹‹¢´­˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3ò4˜ñÛÍ"	 Að5" È EÅÈ­ í¡!ûãÖâ–:;	y<ñ	=&>*?Î@ A²
+‹°‹‹ÉÝñ	&*Î ²Á8ˆ9ÊC4D.‹‹¢ôÌ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ù4ðËÛÍ"	 Aâ3 º) ¹Ì° ¦¶!ûãëâñ:;	t<ñ	=&>*?Î@ A²
+‹Ï
+î‹Éžñ	&*Î ²5ùÁ8ˆ9ÊCGD0‹‹¢í’˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3³4ñòÛÍ"	â?î5"F Æc Ê­ Þ³!ûãèâ¡:;	{<Ä=>*?Î@ A²
+‹£Î‹ÉãÄ*Î ²Á8ˆ9ÊC?D0‹‹¢÷ÿ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3Ô4ÚêÛÍ"	Ä@¶7"F¸q ¹Ê­ ç´!ûãéâ¸:;	|<Ä=>*?Î@ A²
+‹×
+ž‹É‘Ä*Î ²Á8ˆ9ÊC@D0‹‹¢ûÔ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¬4©ëÛÍ"	 A¸7" º ·Ì° ”¢!ûã×âÆ:;	z<Ä=>*?Î@ A²
+‹Ë
+‹ÉàÄ*Î ²BÙ
+Á8ˆ9ÊC.D0‹‹¢Òñ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3å4—ÙÛÍ"	Ž@¾9"’ r-De Ê­ ž£!ûãØâÙ:;	v<Ä=>*?Î@ A²
+‹»Ö‹É¿Ä*Î ²Á8ˆ9ÊC/D0‹‹¢œÏ˜ ·
+!‹"‹#‹$‹%Œ&‹'ˆ(Â)*‹+‹,‹-.)/‹01X2;3¼4ÄÚÛÍ"	Ž@¾9"º e·Æ¤ ÑÆ!ûãõ†Æ:;	õ<å='>*?Î@ A²
+‹Ê‹Éš¡*Î ²BÈÀ‹¡”‡Ä™ ¿!‹"‹#‹$¡%Œ&Œ'ø(Â)*‹+‹,‹-.)/‹01X2;34Õœ»Í"	þ8¶>*‚  â£  Ÿ
